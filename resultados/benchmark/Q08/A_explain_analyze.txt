@@ -1,0 +1,10 @@
+-> Table scan on <temporary>  (cost=1309..1329 rows=1404) (actual time=20.7..21.2 rows=4160 loops=1)
+    -> Temporary table with deduplication  (cost=1309..1309 rows=1404) (actual time=20.7..20.7 rows=4160 loops=1)
+        -> Nested loop inner join  (cost=1169 rows=1404) (actual time=0.0614..16.9 rows=5232 loops=1)
+            -> Nested loop inner join  (cost=677 rows=1404) (actual time=0.0555..6.82 rows=5232 loops=1)
+                -> Filter: (p.area = 'Computação')  (cost=205 rows=200) (actual time=0.0414..0.778 rows=833 loops=1)
+                    -> Table scan on p  (cost=205 rows=2000) (actual time=0.0373..0.569 rows=2000 loops=1)
+                -> Filter: (ci.relevancia >= 8.00)  (cost=0.261 rows=7.02) (actual time=0.00299..0.00689 rows=6.28 loops=833)
+                    -> Index lookup on ci using PRIMARY (id_pesquisa=p.id_pesquisa)  (cost=0.261 rows=21.1) (actual time=0.00258..0.0055 rows=18.9 loops=833)
+            -> Single-row index lookup on a using PRIMARY (id_artigo=ci.id_artigo)  (cost=0.25 rows=1) (actual time=0.00178..0.0018 rows=1 loops=5232)
+

@@ -1,0 +1,45 @@
+{
+  "antes": {
+    "Professor": 1,
+    "Aluno": 1,
+    "Projeto": 0,
+    "Pesquisa": 0,
+    "Artigo": 0,
+    "Participa": 0,
+    "Leitura": 0,
+    "Citacao": 0,
+    "PalavraChave": 0
+  },
+  "removidos": {
+    "Professor": [
+      [
+        "TESTE001",
+        "Professor Teste",
+        "professor@teste.com",
+        "Computacao"
+      ]
+    ],
+    "Aluno": [
+      [
+        "TESTE001",
+        "Aluno Teste",
+        "aluno@teste.com",
+        "Graduacao",
+        "Engenharia de Computacao",
+        "2026-01-01",
+        "TESTE001"
+      ]
+    ]
+  },
+  "depois": {
+    "Professor": 0,
+    "Aluno": 0,
+    "Projeto": 0,
+    "Pesquisa": 0,
+    "Artigo": 0,
+    "Participa": 0,
+    "Leitura": 0,
+    "Citacao": 0,
+    "PalavraChave": 0
+  }
+}

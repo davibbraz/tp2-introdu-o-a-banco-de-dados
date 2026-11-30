@@ -1,0 +1,2 @@
+-> Index range scan on Artigo using idx_artigo_data over ('2024-01-01' <= data_publicacao < '2025-01-01'), with index condition: ((Artigo.data_publicacao >= DATE'2024-01-01') and (Artigo.data_publicacao < DATE'2025-01-01'))  (cost=806 rows=1791) (actual time=0.359..3.66 rows=1791 loops=1)
+

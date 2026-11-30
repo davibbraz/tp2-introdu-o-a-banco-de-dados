@@ -1,0 +1,543 @@
+{
+  "tag": "T3bc90a55c",
+  "inicio_utc": "2026-11-29T22:01:48.877748+00:00",
+  "antes": {
+    "Professor": 1,
+    "Aluno": 1,
+    "Projeto": 0,
+    "Pesquisa": 0,
+    "Artigo": 0,
+    "Participa": 0,
+    "Leitura": 0,
+    "Citacao": 0,
+    "PalavraChave": 0
+  },
+  "eventos": [
+    {
+      "sql": "INSERT INTO Professor VALUES (%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c",
+        "Docente Integridade",
+        "T3bc90a55c@example.invalid",
+        "Computação"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO Aluno VALUES (%s,%s,%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c0",
+        "Discente Integridade",
+        "T3bc90a55c0@example.invalid",
+        "Mestrado",
+        "Computação",
+        "2026-04-07",
+        "T3bc90a55c"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO Aluno VALUES (%s,%s,%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c1",
+        "Discente Integridade",
+        "T3bc90a55c1@example.invalid",
+        "Mestrado",
+        "Computação",
+        "2026-04-07",
+        "T3bc90a55c"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO Aluno VALUES (%s,%s,%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c2",
+        "Discente Integridade",
+        "T3bc90a55c2@example.invalid",
+        "Mestrado",
+        "Computação",
+        "2026-04-07",
+        "T3bc90a55c"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO Projeto(titulo,data_inicio,siape_professor) VALUES (%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c",
+        "2026-01-01",
+        "T3bc90a55c"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "CALL CriarPesquisa(%s,%s,%s,%s,%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c",
+        "Computação",
+        "Banco de Dados",
+        "2026-02-13",
+        "Em andamento",
+        1,
+        "T3bc90a55c0",
+        "Pesquisador",
+        "2026-02-13"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "CriarPesquisa sucesso cria pesquisa e participação",
+      "passou": true
+    },
+    {
+      "teste": "CriarPesquisa falha: aluno inexistente",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Participa`, CONSTRAINT `Participa_ibfk_1` FOREIGN KEY (`matricula`) REFERENCES `Aluno` (`matricula`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "rollback de CriarPesquisa: aluno inexistente",
+      "passou": true
+    },
+    {
+      "teste": "CriarPesquisa falha: projeto inexistente",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Pesquisa`, CONSTRAINT `Pesquisa_ibfk_1` FOREIGN KEY (`id_projeto`) REFERENCES `Projeto` (`id_projeto`) ON DELETE SET NULL)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "rollback de CriarPesquisa: projeto inexistente",
+      "passou": true
+    },
+    {
+      "teste": "CriarPesquisa falha: titulo nulo",
+      "erro": [
+        1048,
+        "Column 'titulo' cannot be null"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "rollback de CriarPesquisa: titulo nulo",
+      "passou": true
+    },
+    {
+      "teste": "Último participante não pode sair",
+      "erro": [
+        1644,
+        "A pesquisa deve ter pelo menos um participante."
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Remoção do último sofre rollback",
+      "passou": true
+    },
+    {
+      "sql": "INSERT INTO Participa VALUES (%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c1",
+        1,
+        "Colaborador",
+        "2026-02-13"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "CALL RemoverParticipante(%s,%s)",
+      "parametros": [
+        "T3bc90a55c0",
+        1
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Remoção com dois participantes tem sucesso",
+      "passou": true
+    },
+    {
+      "teste": "Participante inexistente",
+      "erro": [
+        1644,
+        "Participante inexistente."
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Pesquisa inexistente",
+      "erro": [
+        1644,
+        "Pesquisa inexistente."
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Falhas de remoção preservam contagem",
+      "passou": true
+    },
+    {
+      "sql": "INSERT INTO Participa VALUES (%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c0",
+        1,
+        "Colaborador",
+        "2026-02-13"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Remoções concorrentes preservam totalidade",
+      "passou": true
+    },
+    {
+      "sql": "INSERT INTO Artigo(titulo,veiculo,data_publicacao,tipo,matricula_aluno,data_cadastro) VALUES (%s,%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c",
+        "Veículo Teste",
+        "2025-12-20",
+        "Conferência",
+        "T3bc90a55c2",
+        "2026-02-13"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO Leitura VALUES (%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55c0",
+        1,
+        "2026-02-14",
+        8.5,
+        "Teste de integridade"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO Citacao VALUES (%s,%s,%s,%s)",
+      "parametros": [
+        1,
+        1,
+        "Fundamentação",
+        9
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "INSERT INTO PalavraChave VALUES (%s,%s)",
+      "parametros": [
+        1,
+        "integridade"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "FK Aluno.siape_professor",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Aluno`, CONSTRAINT `Aluno_ibfk_1` FOREIGN KEY (`siape_professor`) REFERENCES `Professor` (`siape`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Projeto.siape_professor",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Projeto`, CONSTRAINT `Projeto_ibfk_1` FOREIGN KEY (`siape_professor`) REFERENCES `Professor` (`siape`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Pesquisa.id_projeto",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Pesquisa`, CONSTRAINT `Pesquisa_ibfk_1` FOREIGN KEY (`id_projeto`) REFERENCES `Projeto` (`id_projeto`) ON DELETE SET NULL)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Artigo.matricula_aluno",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Artigo`, CONSTRAINT `Artigo_ibfk_1` FOREIGN KEY (`matricula_aluno`) REFERENCES `Aluno` (`matricula`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Participa.matricula",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Participa`, CONSTRAINT `Participa_ibfk_1` FOREIGN KEY (`matricula`) REFERENCES `Aluno` (`matricula`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Participa.id_pesquisa",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Participa`, CONSTRAINT `Participa_ibfk_2` FOREIGN KEY (`id_pesquisa`) REFERENCES `Pesquisa` (`id_pesquisa`) ON DELETE CASCADE)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Leitura.matricula",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Leitura`, CONSTRAINT `Leitura_ibfk_1` FOREIGN KEY (`matricula`) REFERENCES `Aluno` (`matricula`) ON DELETE CASCADE)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Leitura.id_artigo",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Leitura`, CONSTRAINT `Leitura_ibfk_2` FOREIGN KEY (`id_artigo`) REFERENCES `Artigo` (`id_artigo`) ON DELETE CASCADE)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Citacao.id_pesquisa",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Citacao`, CONSTRAINT `Citacao_ibfk_1` FOREIGN KEY (`id_pesquisa`) REFERENCES `Pesquisa` (`id_pesquisa`) ON DELETE CASCADE)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK Citacao.id_artigo",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`Citacao`, CONSTRAINT `Citacao_ibfk_2` FOREIGN KEY (`id_artigo`) REFERENCES `Artigo` (`id_artigo`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "FK PalavraChave.id_artigo",
+      "erro": [
+        1452,
+        "Cannot add or update a child row: a foreign key constraint fails (`gestao_pesquisa`.`PalavraChave`, CONSTRAINT `PalavraChave_ibfk_1` FOREIGN KEY (`id_artigo`) REFERENCES `Artigo` (`id_artigo`) ON DELETE CASCADE)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "PK duplicada",
+      "erro": [
+        1062,
+        "Duplicate entry '1-integridade' for key 'PalavraChave.PRIMARY'"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Totalidade Orienta: NOT NULL",
+      "erro": [
+        1048,
+        "Column 'siape_professor' cannot be null"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Totalidade Coordena: NOT NULL",
+      "erro": [
+        1048,
+        "Column 'siape_professor' cannot be null"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Totalidade Cadastra: NOT NULL",
+      "erro": [
+        1048,
+        "Column 'matricula_aluno' cannot be null"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Professor referenciado: RESTRICT",
+      "erro": [
+        1451,
+        "Cannot delete or update a parent row: a foreign key constraint fails (`gestao_pesquisa`.`Aluno`, CONSTRAINT `Aluno_ibfk_1` FOREIGN KEY (`siape_professor`) REFERENCES `Professor` (`siape`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Aluno participante: RESTRICT",
+      "erro": [
+        1451,
+        "Cannot delete or update a parent row: a foreign key constraint fails (`gestao_pesquisa`.`Participa`, CONSTRAINT `Participa_ibfk_1` FOREIGN KEY (`matricula`) REFERENCES `Aluno` (`matricula`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Aluno cadastrante: RESTRICT",
+      "erro": [
+        1451,
+        "Cannot delete or update a parent row: a foreign key constraint fails (`gestao_pesquisa`.`Artigo`, CONSTRAINT `Artigo_ibfk_1` FOREIGN KEY (`matricula_aluno`) REFERENCES `Aluno` (`matricula`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "teste": "Artigo citado: RESTRICT",
+      "erro": [
+        1451,
+        "Cannot delete or update a parent row: a foreign key constraint fails (`gestao_pesquisa`.`Citacao`, CONSTRAINT `Citacao_ibfk_2` FOREIGN KEY (`id_artigo`) REFERENCES `Artigo` (`id_artigo`) ON DELETE RESTRICT)"
+      ],
+      "passou": true
+    },
+    {
+      "sql": "DELETE FROM Projeto WHERE id_projeto=%s",
+      "parametros": [
+        1
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Projeto SET NULL",
+      "passou": true
+    },
+    {
+      "sql": "DELETE FROM Pesquisa WHERE id_pesquisa=%s",
+      "parametros": [
+        1
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Pesquisa CASCADE Participa e Citacao",
+      "passou": true
+    },
+    {
+      "sql": "DELETE FROM Artigo WHERE id_artigo=%s",
+      "parametros": [
+        1
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Artigo CASCADE Leitura e PalavraChave",
+      "passou": true
+    },
+    {
+      "sql": "DELETE FROM Participa WHERE matricula=%s",
+      "parametros": [
+        "T3bc90a55c0"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "sql": "DELETE FROM Aluno WHERE matricula=%s",
+      "parametros": [
+        "T3bc90a55c0"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Aluno CASCADE Leitura",
+      "passou": true
+    },
+    {
+      "sql": "DELETE FROM Participa WHERE id_pesquisa=%s",
+      "parametros": [
+        1
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "Conta atual permite violação direta de totalidade (brecha)",
+      "passou": true
+    },
+    {
+      "sql": "INSERT INTO Pesquisa(titulo,area,sub_area,data_inicio,status) VALUES (%s,%s,%s,%s,%s)",
+      "parametros": [
+        "T3bc90a55cdireta",
+        "Computação",
+        "BD",
+        "2026-02-13",
+        "Planejada"
+      ],
+      "colunas": [],
+      "linhas": []
+    },
+    {
+      "teste": "INSERT direto permite pesquisa sem participante (brecha)",
+      "passou": true
+    },
+    {
+      "sql": "SELECT matricula,data_ingresso,CAST(data_ingresso AS CHAR),DATE_FORMAT(data_ingresso,'%%d/%%m/%%Y'),YEAR(data_ingresso),MONTH(data_ingresso),DAYOFMONTH(data_ingresso) FROM Aluno WHERE matricula=%s",
+      "parametros": [
+        "T3bc90a55c0"
+      ],
+      "colunas": [
+        "matricula",
+        "data_ingresso",
+        "CAST(data_ingresso AS CHAR)",
+        "DATE_FORMAT(data_ingresso,'%d/%m/%Y')",
+        "YEAR(data_ingresso)",
+        "MONTH(data_ingresso)",
+        "DAYOFMONTH(data_ingresso)"
+      ],
+      "linhas": [
+        [
+          "T3bc90a55c0",
+          "2026-04-07",
+          "2026-04-07",
+          "07/04/2026",
+          2026,
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "teste": "Data DATE preserva ano mês e dia",
+      "passou": true
+    }
+  ],
+  "concorrencia": [
+    {
+      "matricula": "T3bc90a55c0",
+      "resultado": "erro",
+      "codigo": 1644,
+      "mensagem": "A pesquisa deve ter pelo menos um participante."
+    },
+    {
+      "matricula": "T3bc90a55c1",
+      "resultado": "sucesso"
+    }
+  ],
+  "status": "aprovado_com_brecha_de_permissoes_identificada",
+  "depois": {
+    "Professor": 1,
+    "Aluno": 1,
+    "Projeto": 0,
+    "Pesquisa": 0,
+    "Artigo": 0,
+    "Participa": 0,
+    "Leitura": 0,
+    "Citacao": 0,
+    "PalavraChave": 0
+  },
+  "limpeza_confere": true
+}

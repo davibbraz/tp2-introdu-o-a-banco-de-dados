@@ -1,0 +1,106 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "5829.76"
+    },
+    "nested_loop": [
+      {
+        "table": {
+          "table_name": "r",
+          "access_type": "range",
+          "possible_keys": [
+            "PRIMARY",
+            "idx_artigo_data"
+          ],
+          "key": "idx_artigo_data",
+          "used_key_parts": [
+            "data_publicacao"
+          ],
+          "key_length": "3",
+          "rows_examined_per_scan": 1791,
+          "rows_produced_per_join": 1791,
+          "filtered": "100.00",
+          "index_condition": "((`gestao_pesquisa`.`r`.`data_publicacao` >= DATE'2024-01-01') and (`gestao_pesquisa`.`r`.`data_publicacao` < DATE'2025-01-01'))",
+          "cost_info": {
+            "read_cost": "627.11",
+            "eval_cost": "179.10",
+            "prefix_cost": "806.21",
+            "data_read_per_join": "5M"
+          },
+          "used_columns": [
+            "id_artigo",
+            "titulo",
+            "data_publicacao"
+          ]
+        }
+      },
+      {
+        "table": {
+          "table_name": "l",
+          "access_type": "ref",
+          "possible_keys": [
+            "PRIMARY",
+            "id_artigo"
+          ],
+          "key": "id_artigo",
+          "used_key_parts": [
+            "id_artigo"
+          ],
+          "key_length": "4",
+          "ref": [
+            "gestao_pesquisa.r.id_artigo"
+          ],
+          "rows_examined_per_scan": 6,
+          "rows_produced_per_join": 3587,
+          "filtered": "33.33",
+          "cost_info": {
+            "read_cost": "2691.26",
+            "eval_cost": "358.80",
+            "prefix_cost": "4573.97",
+            "data_read_per_join": "308K"
+          },
+          "used_columns": [
+            "matricula",
+            "id_artigo",
+            "nota"
+          ],
+          "attached_condition": "(`gestao_pesquisa`.`l`.`nota` >= 9.00)"
+        }
+      },
+      {
+        "table": {
+          "table_name": "a",
+          "access_type": "eq_ref",
+          "possible_keys": [
+            "PRIMARY",
+            "idx_aluno_curso_nivel"
+          ],
+          "key": "PRIMARY",
+          "used_key_parts": [
+            "matricula"
+          ],
+          "key_length": "62",
+          "ref": [
+            "gestao_pesquisa.l.matricula"
+          ],
+          "rows_examined_per_scan": 1,
+          "rows_produced_per_join": 1342,
+          "filtered": "37.43",
+          "cost_info": {
+            "read_cost": "897.00",
+            "eval_cost": "134.29",
+            "prefix_cost": "5829.76",
+            "data_read_per_join": "2M"
+          },
+          "used_columns": [
+            "matricula",
+            "nome",
+            "curso"
+          ],
+          "attached_condition": "(`gestao_pesquisa`.`a`.`curso` = 'Computação')"
+        }
+      }
+    ]
+  }
+}

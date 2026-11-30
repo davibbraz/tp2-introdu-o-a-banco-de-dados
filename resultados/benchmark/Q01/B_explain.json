@@ -1,0 +1,27 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "3055.75"
+    },
+    "table": {
+      "table_name": "Artigo",
+      "access_type": "ALL",
+      "rows_examined_per_scan": 29835,
+      "rows_produced_per_join": 29835,
+      "filtered": "100.00",
+      "cost_info": {
+        "read_cost": "72.25",
+        "eval_cost": "2983.50",
+        "prefix_cost": "3055.75",
+        "data_read_per_join": "88M"
+      },
+      "used_columns": [
+        "id_artigo",
+        "titulo",
+        "data_publicacao"
+      ],
+      "attached_condition": "(year(`gestao_pesquisa`.`Artigo`.`data_publicacao`) = 2024)"
+    }
+  }
+}

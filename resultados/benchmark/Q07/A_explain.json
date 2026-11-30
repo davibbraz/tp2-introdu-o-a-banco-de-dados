@@ -1,0 +1,108 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "18.60"
+    },
+    "duplicates_removal": {
+      "using_temporary_table": true,
+      "using_filesort": false,
+      "nested_loop": [
+        {
+          "table": {
+            "table_name": "a",
+            "access_type": "ref",
+            "possible_keys": [
+              "PRIMARY",
+              "siape_professor"
+            ],
+            "key": "siape_professor",
+            "used_key_parts": [
+              "siape_professor"
+            ],
+            "key_length": "62",
+            "ref": [
+              "const"
+            ],
+            "rows_examined_per_scan": 15,
+            "rows_produced_per_join": 15,
+            "filtered": "100.00",
+            "using_index": true,
+            "cost_info": {
+              "read_cost": "0.30",
+              "eval_cost": "1.50",
+              "prefix_cost": "1.80",
+              "data_read_per_join": "28K"
+            },
+            "used_columns": [
+              "matricula",
+              "siape_professor"
+            ]
+          }
+        },
+        {
+          "table": {
+            "table_name": "pa",
+            "access_type": "ref",
+            "possible_keys": [
+              "PRIMARY",
+              "id_pesquisa"
+            ],
+            "key": "PRIMARY",
+            "used_key_parts": [
+              "matricula"
+            ],
+            "key_length": "62",
+            "ref": [
+              "gestao_pesquisa.a.matricula"
+            ],
+            "rows_examined_per_scan": 1,
+            "rows_produced_per_join": 28,
+            "filtered": "100.00",
+            "using_index": true,
+            "cost_info": {
+              "read_cost": "3.81",
+              "eval_cost": "2.89",
+              "prefix_cost": "8.49",
+              "data_read_per_join": "13K"
+            },
+            "used_columns": [
+              "matricula",
+              "id_pesquisa"
+            ]
+          }
+        },
+        {
+          "table": {
+            "table_name": "p",
+            "access_type": "eq_ref",
+            "possible_keys": [
+              "PRIMARY"
+            ],
+            "key": "PRIMARY",
+            "used_key_parts": [
+              "id_pesquisa"
+            ],
+            "key_length": "4",
+            "ref": [
+              "gestao_pesquisa.pa.id_pesquisa"
+            ],
+            "rows_examined_per_scan": 1,
+            "rows_produced_per_join": 28,
+            "filtered": "100.00",
+            "cost_info": {
+              "read_cost": "7.22",
+              "eval_cost": "2.89",
+              "prefix_cost": "18.60",
+              "data_read_per_join": "55K"
+            },
+            "used_columns": [
+              "id_pesquisa",
+              "titulo"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

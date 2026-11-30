@@ -1,0 +1,1090 @@
+{
+  "instante_utc": "2026-11-29T22:09:06.684856+00:00",
+  "contagens": {
+    "Professor": 200,
+    "Aluno": 4000,
+    "Projeto": 600,
+    "Pesquisa": 2000,
+    "Artigo": 30000,
+    "Participa": 5896,
+    "Leitura": 180000,
+    "Citacao": 38318,
+    "PalavraChave": 90000
+  },
+  "testes": [
+    {
+      "teste": "DDL: colunas de Professor",
+      "passou": true,
+      "esperado": [
+        [
+          "siape",
+          "varchar(15)",
+          true,
+          false
+        ],
+        [
+          "nome",
+          "varchar(150)",
+          true,
+          false
+        ],
+        [
+          "email",
+          "varchar(150)",
+          true,
+          false
+        ],
+        [
+          "area",
+          "varchar(100)",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "siape",
+          "varchar(15)",
+          1,
+          0
+        ],
+        [
+          "nome",
+          "varchar(150)",
+          1,
+          0
+        ],
+        [
+          "email",
+          "varchar(150)",
+          1,
+          0
+        ],
+        [
+          "area",
+          "varchar(100)",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Professor",
+      "passou": true,
+      "esperado": [
+        "siape"
+      ],
+      "real": [
+        "siape"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Professor",
+      "passou": true,
+      "esperado": [],
+      "real": []
+    },
+    {
+      "teste": "DDL: colunas de Aluno",
+      "passou": true,
+      "esperado": [
+        [
+          "matricula",
+          "varchar(15)",
+          true,
+          false
+        ],
+        [
+          "nome",
+          "varchar(150)",
+          true,
+          false
+        ],
+        [
+          "email",
+          "varchar(150)",
+          true,
+          false
+        ],
+        [
+          "nivel",
+          "varchar(50)",
+          true,
+          false
+        ],
+        [
+          "curso",
+          "varchar(100)",
+          true,
+          false
+        ],
+        [
+          "data_ingresso",
+          "date",
+          true,
+          false
+        ],
+        [
+          "siape_professor",
+          "varchar(15)",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "matricula",
+          "varchar(15)",
+          1,
+          0
+        ],
+        [
+          "nome",
+          "varchar(150)",
+          1,
+          0
+        ],
+        [
+          "email",
+          "varchar(150)",
+          1,
+          0
+        ],
+        [
+          "nivel",
+          "varchar(50)",
+          1,
+          0
+        ],
+        [
+          "curso",
+          "varchar(100)",
+          1,
+          0
+        ],
+        [
+          "data_ingresso",
+          "date",
+          1,
+          0
+        ],
+        [
+          "siape_professor",
+          "varchar(15)",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Aluno",
+      "passou": true,
+      "esperado": [
+        "matricula"
+      ],
+      "real": [
+        "matricula"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Aluno",
+      "passou": true,
+      "esperado": [
+        [
+          "siape_professor",
+          "Professor",
+          "siape",
+          "RESTRICT"
+        ]
+      ],
+      "real": [
+        [
+          "siape_professor",
+          "Professor",
+          "siape",
+          "RESTRICT"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de Projeto",
+      "passou": true,
+      "esperado": [
+        [
+          "id_projeto",
+          "int unsigned",
+          true,
+          true
+        ],
+        [
+          "titulo",
+          "varchar(255)",
+          true,
+          false
+        ],
+        [
+          "agencia_fomento",
+          "varchar(100)",
+          false,
+          false
+        ],
+        [
+          "data_inicio",
+          "date",
+          true,
+          false
+        ],
+        [
+          "data_fim",
+          "date",
+          false,
+          false
+        ],
+        [
+          "siape_professor",
+          "varchar(15)",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "id_projeto",
+          "int unsigned",
+          1,
+          1
+        ],
+        [
+          "titulo",
+          "varchar(255)",
+          1,
+          0
+        ],
+        [
+          "agencia_fomento",
+          "varchar(100)",
+          0,
+          0
+        ],
+        [
+          "data_inicio",
+          "date",
+          1,
+          0
+        ],
+        [
+          "data_fim",
+          "date",
+          0,
+          0
+        ],
+        [
+          "siape_professor",
+          "varchar(15)",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Projeto",
+      "passou": true,
+      "esperado": [
+        "id_projeto"
+      ],
+      "real": [
+        "id_projeto"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Projeto",
+      "passou": true,
+      "esperado": [
+        [
+          "siape_professor",
+          "Professor",
+          "siape",
+          "RESTRICT"
+        ]
+      ],
+      "real": [
+        [
+          "siape_professor",
+          "Professor",
+          "siape",
+          "RESTRICT"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de Pesquisa",
+      "passou": true,
+      "esperado": [
+        [
+          "id_pesquisa",
+          "int unsigned",
+          true,
+          true
+        ],
+        [
+          "titulo",
+          "varchar(255)",
+          true,
+          false
+        ],
+        [
+          "area",
+          "varchar(100)",
+          true,
+          false
+        ],
+        [
+          "sub_area",
+          "varchar(100)",
+          true,
+          false
+        ],
+        [
+          "data_inicio",
+          "date",
+          true,
+          false
+        ],
+        [
+          "status",
+          "varchar(30)",
+          true,
+          false
+        ],
+        [
+          "id_projeto",
+          "int unsigned",
+          false,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "id_pesquisa",
+          "int unsigned",
+          1,
+          1
+        ],
+        [
+          "titulo",
+          "varchar(255)",
+          1,
+          0
+        ],
+        [
+          "area",
+          "varchar(100)",
+          1,
+          0
+        ],
+        [
+          "sub_area",
+          "varchar(100)",
+          1,
+          0
+        ],
+        [
+          "data_inicio",
+          "date",
+          1,
+          0
+        ],
+        [
+          "status",
+          "varchar(30)",
+          1,
+          0
+        ],
+        [
+          "id_projeto",
+          "int unsigned",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Pesquisa",
+      "passou": true,
+      "esperado": [
+        "id_pesquisa"
+      ],
+      "real": [
+        "id_pesquisa"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Pesquisa",
+      "passou": true,
+      "esperado": [
+        [
+          "id_projeto",
+          "Projeto",
+          "id_projeto",
+          "SET NULL"
+        ]
+      ],
+      "real": [
+        [
+          "id_projeto",
+          "Projeto",
+          "id_projeto",
+          "SET NULL"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de Artigo",
+      "passou": true,
+      "esperado": [
+        [
+          "id_artigo",
+          "int unsigned",
+          true,
+          true
+        ],
+        [
+          "titulo",
+          "varchar(255)",
+          true,
+          false
+        ],
+        [
+          "veiculo",
+          "varchar(200)",
+          true,
+          false
+        ],
+        [
+          "data_publicacao",
+          "date",
+          true,
+          false
+        ],
+        [
+          "doi",
+          "varchar(255)",
+          false,
+          false
+        ],
+        [
+          "tipo",
+          "varchar(50)",
+          true,
+          false
+        ],
+        [
+          "matricula_aluno",
+          "varchar(15)",
+          true,
+          false
+        ],
+        [
+          "data_cadastro",
+          "date",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "id_artigo",
+          "int unsigned",
+          1,
+          1
+        ],
+        [
+          "titulo",
+          "varchar(255)",
+          1,
+          0
+        ],
+        [
+          "veiculo",
+          "varchar(200)",
+          1,
+          0
+        ],
+        [
+          "data_publicacao",
+          "date",
+          1,
+          0
+        ],
+        [
+          "doi",
+          "varchar(255)",
+          0,
+          0
+        ],
+        [
+          "tipo",
+          "varchar(50)",
+          1,
+          0
+        ],
+        [
+          "matricula_aluno",
+          "varchar(15)",
+          1,
+          0
+        ],
+        [
+          "data_cadastro",
+          "date",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Artigo",
+      "passou": true,
+      "esperado": [
+        "id_artigo"
+      ],
+      "real": [
+        "id_artigo"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Artigo",
+      "passou": true,
+      "esperado": [
+        [
+          "matricula_aluno",
+          "Aluno",
+          "matricula",
+          "RESTRICT"
+        ]
+      ],
+      "real": [
+        [
+          "matricula_aluno",
+          "Aluno",
+          "matricula",
+          "RESTRICT"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de Participa",
+      "passou": true,
+      "esperado": [
+        [
+          "matricula",
+          "varchar(15)",
+          true,
+          false
+        ],
+        [
+          "id_pesquisa",
+          "int unsigned",
+          true,
+          false
+        ],
+        [
+          "papel",
+          "varchar(100)",
+          true,
+          false
+        ],
+        [
+          "data_entrada",
+          "date",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "matricula",
+          "varchar(15)",
+          1,
+          0
+        ],
+        [
+          "id_pesquisa",
+          "int unsigned",
+          1,
+          0
+        ],
+        [
+          "papel",
+          "varchar(100)",
+          1,
+          0
+        ],
+        [
+          "data_entrada",
+          "date",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Participa",
+      "passou": true,
+      "esperado": [
+        "matricula",
+        "id_pesquisa"
+      ],
+      "real": [
+        "matricula",
+        "id_pesquisa"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Participa",
+      "passou": true,
+      "esperado": [
+        [
+          "matricula",
+          "Aluno",
+          "matricula",
+          "RESTRICT"
+        ],
+        [
+          "id_pesquisa",
+          "Pesquisa",
+          "id_pesquisa",
+          "CASCADE"
+        ]
+      ],
+      "real": [
+        [
+          "id_pesquisa",
+          "Pesquisa",
+          "id_pesquisa",
+          "CASCADE"
+        ],
+        [
+          "matricula",
+          "Aluno",
+          "matricula",
+          "RESTRICT"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de Leitura",
+      "passou": true,
+      "esperado": [
+        [
+          "matricula",
+          "varchar(15)",
+          true,
+          false
+        ],
+        [
+          "id_artigo",
+          "int unsigned",
+          true,
+          false
+        ],
+        [
+          "data_leitura",
+          "date",
+          true,
+          false
+        ],
+        [
+          "nota",
+          "decimal(4,2)",
+          false,
+          false
+        ],
+        [
+          "comentario",
+          "text",
+          false,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "matricula",
+          "varchar(15)",
+          1,
+          0
+        ],
+        [
+          "id_artigo",
+          "int unsigned",
+          1,
+          0
+        ],
+        [
+          "data_leitura",
+          "date",
+          1,
+          0
+        ],
+        [
+          "nota",
+          "decimal(4,2)",
+          0,
+          0
+        ],
+        [
+          "comentario",
+          "text",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Leitura",
+      "passou": true,
+      "esperado": [
+        "matricula",
+        "id_artigo"
+      ],
+      "real": [
+        "matricula",
+        "id_artigo"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Leitura",
+      "passou": true,
+      "esperado": [
+        [
+          "matricula",
+          "Aluno",
+          "matricula",
+          "CASCADE"
+        ],
+        [
+          "id_artigo",
+          "Artigo",
+          "id_artigo",
+          "CASCADE"
+        ]
+      ],
+      "real": [
+        [
+          "id_artigo",
+          "Artigo",
+          "id_artigo",
+          "CASCADE"
+        ],
+        [
+          "matricula",
+          "Aluno",
+          "matricula",
+          "CASCADE"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de Citacao",
+      "passou": true,
+      "esperado": [
+        [
+          "id_pesquisa",
+          "int unsigned",
+          true,
+          false
+        ],
+        [
+          "id_artigo",
+          "int unsigned",
+          true,
+          false
+        ],
+        [
+          "secao",
+          "varchar(100)",
+          true,
+          false
+        ],
+        [
+          "relevancia",
+          "decimal(4,2)",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "id_pesquisa",
+          "int unsigned",
+          1,
+          0
+        ],
+        [
+          "id_artigo",
+          "int unsigned",
+          1,
+          0
+        ],
+        [
+          "secao",
+          "varchar(100)",
+          1,
+          0
+        ],
+        [
+          "relevancia",
+          "decimal(4,2)",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de Citacao",
+      "passou": true,
+      "esperado": [
+        "id_pesquisa",
+        "id_artigo"
+      ],
+      "real": [
+        "id_pesquisa",
+        "id_artigo"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de Citacao",
+      "passou": true,
+      "esperado": [
+        [
+          "id_pesquisa",
+          "Pesquisa",
+          "id_pesquisa",
+          "CASCADE"
+        ],
+        [
+          "id_artigo",
+          "Artigo",
+          "id_artigo",
+          "RESTRICT"
+        ]
+      ],
+      "real": [
+        [
+          "id_artigo",
+          "Artigo",
+          "id_artigo",
+          "RESTRICT"
+        ],
+        [
+          "id_pesquisa",
+          "Pesquisa",
+          "id_pesquisa",
+          "CASCADE"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: colunas de PalavraChave",
+      "passou": true,
+      "esperado": [
+        [
+          "id_artigo",
+          "int unsigned",
+          true,
+          false
+        ],
+        [
+          "palavra_chave",
+          "varchar(100)",
+          true,
+          false
+        ]
+      ],
+      "real": [
+        [
+          "id_artigo",
+          "int unsigned",
+          1,
+          0
+        ],
+        [
+          "palavra_chave",
+          "varchar(100)",
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: PK de PalavraChave",
+      "passou": true,
+      "esperado": [
+        "id_artigo",
+        "palavra_chave"
+      ],
+      "real": [
+        "id_artigo",
+        "palavra_chave"
+      ]
+    },
+    {
+      "teste": "DDL: FKs de PalavraChave",
+      "passou": true,
+      "esperado": [
+        [
+          "id_artigo",
+          "Artigo",
+          "id_artigo",
+          "CASCADE"
+        ]
+      ],
+      "real": [
+        [
+          "id_artigo",
+          "Artigo",
+          "id_artigo",
+          "CASCADE"
+        ]
+      ]
+    },
+    {
+      "teste": "DDL: corpo de CriarPesquisa",
+      "passou": true
+    },
+    {
+      "teste": "DDL: corpo de RemoverParticipante",
+      "passou": true
+    },
+    {
+      "teste": "Pesquisas sem participantes",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Pesquisa p WHERE NOT EXISTS (SELECT 1 FROM Participa pa WHERE pa.id_pesquisa=p.id_pesquisa)"
+    },
+    {
+      "teste": "Cadastro anterior à publicação ou ao ingresso",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Artigo r JOIN Aluno a ON a.matricula=r.matricula_aluno WHERE r.data_cadastro<r.data_publicacao OR r.data_cadastro<a.data_ingresso"
+    },
+    {
+      "teste": "Leitura anterior ao cadastro ou ingresso",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Leitura l JOIN Aluno a ON a.matricula=l.matricula JOIN Artigo r ON r.id_artigo=l.id_artigo WHERE l.data_leitura<r.data_cadastro OR l.data_leitura<a.data_ingresso"
+    },
+    {
+      "teste": "Participação anterior à pesquisa ou ingresso",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Participa pa JOIN Pesquisa p ON p.id_pesquisa=pa.id_pesquisa JOIN Aluno a ON a.matricula=pa.matricula WHERE pa.data_entrada<p.data_inicio OR pa.data_entrada<a.data_ingresso"
+    },
+    {
+      "teste": "Pesquisa anterior ao projeto",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Pesquisa p JOIN Projeto j ON j.id_projeto=p.id_projeto WHERE p.data_inicio<j.data_inicio"
+    },
+    {
+      "teste": "Projeto com fim anterior ao início",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Projeto WHERE data_fim<data_inicio"
+    },
+    {
+      "teste": "Notas fora da escala sintética",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Leitura WHERE nota<0 OR nota>10"
+    },
+    {
+      "teste": "Relevâncias fora da escala sintética",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM Citacao WHERE relevancia<0 OR relevancia>10"
+    },
+    {
+      "teste": "Temporários antigos remanescentes",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT (SELECT COUNT(*) FROM Professor WHERE siape='TESTE001')+(SELECT COUNT(*) FROM Aluno WHERE matricula='TESTE001')"
+    },
+    {
+      "teste": "Onze FKs",
+      "passou": true
+    },
+    {
+      "teste": "Órfãos Aluno.siape_professor",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Aluno` a LEFT JOIN `Professor` b ON b.`siape`=a.`siape_professor` WHERE a.`siape_professor` IS NOT NULL AND b.`siape` IS NULL"
+    },
+    {
+      "teste": "Órfãos Artigo.matricula_aluno",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Artigo` a LEFT JOIN `Aluno` b ON b.`matricula`=a.`matricula_aluno` WHERE a.`matricula_aluno` IS NOT NULL AND b.`matricula` IS NULL"
+    },
+    {
+      "teste": "Órfãos Citacao.id_pesquisa",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Citacao` a LEFT JOIN `Pesquisa` b ON b.`id_pesquisa`=a.`id_pesquisa` WHERE a.`id_pesquisa` IS NOT NULL AND b.`id_pesquisa` IS NULL"
+    },
+    {
+      "teste": "Órfãos Citacao.id_artigo",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Citacao` a LEFT JOIN `Artigo` b ON b.`id_artigo`=a.`id_artigo` WHERE a.`id_artigo` IS NOT NULL AND b.`id_artigo` IS NULL"
+    },
+    {
+      "teste": "Órfãos Leitura.matricula",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Leitura` a LEFT JOIN `Aluno` b ON b.`matricula`=a.`matricula` WHERE a.`matricula` IS NOT NULL AND b.`matricula` IS NULL"
+    },
+    {
+      "teste": "Órfãos Leitura.id_artigo",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Leitura` a LEFT JOIN `Artigo` b ON b.`id_artigo`=a.`id_artigo` WHERE a.`id_artigo` IS NOT NULL AND b.`id_artigo` IS NULL"
+    },
+    {
+      "teste": "Órfãos PalavraChave.id_artigo",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `PalavraChave` a LEFT JOIN `Artigo` b ON b.`id_artigo`=a.`id_artigo` WHERE a.`id_artigo` IS NOT NULL AND b.`id_artigo` IS NULL"
+    },
+    {
+      "teste": "Órfãos Participa.matricula",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Participa` a LEFT JOIN `Aluno` b ON b.`matricula`=a.`matricula` WHERE a.`matricula` IS NOT NULL AND b.`matricula` IS NULL"
+    },
+    {
+      "teste": "Órfãos Participa.id_pesquisa",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Participa` a LEFT JOIN `Pesquisa` b ON b.`id_pesquisa`=a.`id_pesquisa` WHERE a.`id_pesquisa` IS NOT NULL AND b.`id_pesquisa` IS NULL"
+    },
+    {
+      "teste": "Órfãos Pesquisa.id_projeto",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Pesquisa` a LEFT JOIN `Projeto` b ON b.`id_projeto`=a.`id_projeto` WHERE a.`id_projeto` IS NOT NULL AND b.`id_projeto` IS NULL"
+    },
+    {
+      "teste": "Órfãos Projeto.siape_professor",
+      "passou": true,
+      "violacoes": 0,
+      "sql": "SELECT COUNT(*) FROM `Projeto` a LEFT JOIN `Professor` b ON b.`siape`=a.`siape_professor` WHERE a.`siape_professor` IS NOT NULL AND b.`siape` IS NULL"
+    },
+    {
+      "teste": "FKs ativas na sessão",
+      "passou": true
+    }
+  ],
+  "todos_passaram": true,
+  "limite": "Ausência de violações na carga não elimina a brecha de permissões identificada."
+}

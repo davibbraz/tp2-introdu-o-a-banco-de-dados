@@ -1,0 +1,72 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "1488.41"
+    },
+    "nested_loop": [
+      {
+        "table": {
+          "table_name": "pc",
+          "access_type": "ref",
+          "possible_keys": [
+            "PRIMARY",
+            "idx_palavra_termo"
+          ],
+          "key": "idx_palavra_termo",
+          "used_key_parts": [
+            "palavra_chave"
+          ],
+          "key_length": "402",
+          "ref": [
+            "const"
+          ],
+          "rows_examined_per_scan": 2750,
+          "rows_produced_per_join": 2750,
+          "filtered": "100.00",
+          "using_index": true,
+          "cost_info": {
+            "read_cost": "250.91",
+            "eval_cost": "275.00",
+            "prefix_cost": "525.91",
+            "data_read_per_join": "1M"
+          },
+          "used_columns": [
+            "id_artigo",
+            "palavra_chave"
+          ]
+        }
+      },
+      {
+        "table": {
+          "table_name": "a",
+          "access_type": "eq_ref",
+          "possible_keys": [
+            "PRIMARY"
+          ],
+          "key": "PRIMARY",
+          "used_key_parts": [
+            "id_artigo"
+          ],
+          "key_length": "4",
+          "ref": [
+            "gestao_pesquisa.pc.id_artigo"
+          ],
+          "rows_examined_per_scan": 1,
+          "rows_produced_per_join": 2750,
+          "filtered": "100.00",
+          "cost_info": {
+            "read_cost": "687.50",
+            "eval_cost": "275.00",
+            "prefix_cost": "1488.41",
+            "data_read_per_join": "8M"
+          },
+          "used_columns": [
+            "id_artigo",
+            "titulo"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+-> Nested loop inner join  (cost=5384 rows=1343) (actual time=0.127..49.3 rows=568 loops=1)
+    -> Nested loop inner join  (cost=4128 rows=3588) (actual time=0.103..44.4 rows=1485 loops=1)
+        -> Filter: ((r.data_publicacao >= DATE'2024-01-01') and (r.data_publicacao < DATE'2025-01-01'))  (cost=361 rows=1791) (actual time=0.0338..0.811 rows=1791 loops=1)
+            -> Covering index range scan on r using idx_artigo_data over ('2024-01-01' <= data_publicacao < '2025-01-01')  (cost=361 rows=1791) (actual time=0.0314..0.534 rows=1791 loops=1)
+        -> Filter: (l.nota >= 9.00)  (cost=1.5 rows=2) (actual time=0.0229..0.0242 rows=0.829 loops=1791)
+            -> Index lookup on l using id_artigo (id_artigo=r.id_artigo)  (cost=1.5 rows=6.01) (actual time=0.0219..0.0237 rows=5.89 loops=1791)
+    -> Filter: (a.curso = 'Computação')  (cost=0.25 rows=0.374) (actual time=0.00322..0.00325 rows=0.382 loops=1485)
+        -> Single-row index lookup on a using PRIMARY (matricula=l.matricula)  (cost=0.25 rows=1) (actual time=0.003..0.00302 rows=1 loops=1485)
+-> Select #2 (subquery in projection; dependent)
+    -> Single-row index lookup on r using PRIMARY (id_artigo=l.id_artigo)  (cost=0.35 rows=1) (actual time=0.00292..0.00294 rows=1 loops=568)
+

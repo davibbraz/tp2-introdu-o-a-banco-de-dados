@@ -1,0 +1,29 @@
+{
+  "semente": 202620,
+  "data_referencia": "2026-11-29",
+  "escala": 1,
+  "status": "concluido",
+  "quantidades_planejadas": {
+    "Professor": 200,
+    "Aluno": 4000,
+    "Projeto": 600,
+    "Pesquisa": 2000,
+    "Artigo": 30000,
+    "Leitura": 180000
+  },
+  "ultima_etapa": "Artigos e palavras-chave inseridos",
+  "contagens": {
+    "Professor": 200,
+    "Aluno": 4000,
+    "Projeto": 600,
+    "Pesquisa": 2000,
+    "Artigo": 30000,
+    "Participa": 5896,
+    "Leitura": 180000,
+    "Citacao": 38318,
+    "PalavraChave": 90000
+  },
+  "sha256_fluxo_gerado": "c4bee00d03c6d4412f511c6e934721f8ae1dd6bbb2ee4d1e75230f0bb7cbb490",
+  "segundos_carga": 35.7974012880004,
+  "instante_utc": "2026-11-29T22:04:43.672748+00:00"
+}

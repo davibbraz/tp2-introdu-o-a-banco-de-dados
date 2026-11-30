@@ -1,0 +1,35 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "806.21"
+    },
+    "table": {
+      "table_name": "Artigo",
+      "access_type": "range",
+      "possible_keys": [
+        "idx_artigo_data"
+      ],
+      "key": "idx_artigo_data",
+      "used_key_parts": [
+        "data_publicacao"
+      ],
+      "key_length": "3",
+      "rows_examined_per_scan": 1791,
+      "rows_produced_per_join": 1791,
+      "filtered": "100.00",
+      "index_condition": "((`gestao_pesquisa`.`Artigo`.`data_publicacao` >= DATE'2024-01-01') and (`gestao_pesquisa`.`Artigo`.`data_publicacao` < DATE'2025-01-01'))",
+      "cost_info": {
+        "read_cost": "627.11",
+        "eval_cost": "179.10",
+        "prefix_cost": "806.21",
+        "data_read_per_join": "5M"
+      },
+      "used_columns": [
+        "id_artigo",
+        "titulo",
+        "data_publicacao"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+-> Nested loop inner join  (cost=136 rows=21.3) (actual time=0.0511..1.74 rows=416 loops=1)
+    -> Filter: (j.agencia_fomento = 'CNPq')  (cost=61.5 rows=60) (actual time=0.0311..0.299 rows=244 loops=1)
+        -> Table scan on j  (cost=61.5 rows=600) (actual time=0.0288..0.247 rows=600 loops=1)
+    -> Filter: (p.`status` = 'Em andamento')  (cost=0.889 rows=0.355) (actual time=0.0047..0.00567 rows=1.7 loops=244)
+        -> Index lookup on p using id_projeto (id_projeto=j.id_projeto)  (cost=0.889 rows=3.55) (actual time=0.00435..0.00521 rows=2.82 loops=244)
+

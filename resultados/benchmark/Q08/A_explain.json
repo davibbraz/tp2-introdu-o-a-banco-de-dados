@@ -1,0 +1,100 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "1168.54"
+    },
+    "duplicates_removal": {
+      "using_temporary_table": true,
+      "using_filesort": false,
+      "nested_loop": [
+        {
+          "table": {
+            "table_name": "p",
+            "access_type": "ALL",
+            "possible_keys": [
+              "PRIMARY"
+            ],
+            "rows_examined_per_scan": 2000,
+            "rows_produced_per_join": 200,
+            "filtered": "10.00",
+            "cost_info": {
+              "read_cost": "184.75",
+              "eval_cost": "20.00",
+              "prefix_cost": "204.75",
+              "data_read_per_join": "382K"
+            },
+            "used_columns": [
+              "id_pesquisa",
+              "area"
+            ],
+            "attached_condition": "(`gestao_pesquisa`.`p`.`area` = 'Computação')"
+          }
+        },
+        {
+          "table": {
+            "table_name": "ci",
+            "access_type": "ref",
+            "possible_keys": [
+              "PRIMARY",
+              "id_artigo"
+            ],
+            "key": "PRIMARY",
+            "used_key_parts": [
+              "id_pesquisa"
+            ],
+            "key_length": "4",
+            "ref": [
+              "gestao_pesquisa.p.id_pesquisa"
+            ],
+            "rows_examined_per_scan": 21,
+            "rows_produced_per_join": 1403,
+            "filtered": "33.33",
+            "cost_info": {
+              "read_cost": "51.44",
+              "eval_cost": "140.35",
+              "prefix_cost": "677.30",
+              "data_read_per_join": "570K"
+            },
+            "used_columns": [
+              "id_pesquisa",
+              "id_artigo",
+              "relevancia"
+            ],
+            "attached_condition": "(`gestao_pesquisa`.`ci`.`relevancia` >= 8.00)"
+          }
+        },
+        {
+          "table": {
+            "table_name": "a",
+            "access_type": "eq_ref",
+            "possible_keys": [
+              "PRIMARY"
+            ],
+            "key": "PRIMARY",
+            "used_key_parts": [
+              "id_artigo"
+            ],
+            "key_length": "4",
+            "ref": [
+              "gestao_pesquisa.ci.id_artigo"
+            ],
+            "rows_examined_per_scan": 1,
+            "rows_produced_per_join": 1403,
+            "filtered": "100.00",
+            "cost_info": {
+              "read_cost": "350.89",
+              "eval_cost": "140.35",
+              "prefix_cost": "1168.54",
+              "data_read_per_join": "4M"
+            },
+            "used_columns": [
+              "id_artigo",
+              "titulo"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

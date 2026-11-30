@@ -1,0 +1,6 @@
+-> Nested loop inner join  (cost=162 rows=40.4) (actual time=0.0433..3.07 rows=383 loops=1)
+    -> Filter: (p.area = 'Computação')  (cost=20.8 rows=20) (actual time=0.0208..0.0858 rows=76 loops=1)
+        -> Table scan on p  (cost=20.8 rows=200) (actual time=0.0187..0.0644 rows=200 loops=1)
+    -> Filter: (a.nivel = 'Doutorado')  (cost=5.06 rows=2.02) (actual time=0.0124..0.0388 rows=5.04 loops=76)
+        -> Index lookup on a using siape_professor (siape_professor=p.siape)  (cost=5.06 rows=20.2) (actual time=0.00828..0.0375 rows=19.9 loops=76)
+

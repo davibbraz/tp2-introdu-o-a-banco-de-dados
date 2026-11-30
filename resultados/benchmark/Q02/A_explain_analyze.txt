@@ -1,0 +1,2 @@
+-> Index range scan on Aluno using idx_aluno_curso_nivel over (curso = 'Computação' AND nivel = 'Doutorado') OR (curso = 'Computação' AND nivel = 'Mestrado'), with index condition: ((Aluno.curso = 'Computação') and (Aluno.nivel in ('Mestrado','Doutorado')))  (cost=378 rows=838) (actual time=0.278..3.34 rows=838 loops=1)
+

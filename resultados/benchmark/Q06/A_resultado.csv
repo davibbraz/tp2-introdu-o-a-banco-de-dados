@@ -1,0 +1,569 @@
+matricula,id_artigo,aluno,titulo,nota
+A0002584,1577,Camila Silva Martins,Análise comparativa de materiais: estudo 1576,9.99
+A0003518,6544,Sofia Ribeiro Barbosa,Modelagem de bancos de dados: estudo 6543,9.98
+A0002660,22723,Paula Barbosa Almeida,Estudo longitudinal de bancos de dados: estudo 22722,9.30
+A0000536,12021,Henrique Gomes Ferreira,Métodos computacionais de ecologia: estudo 12020,9.59
+A0003900,2980,João Ribeiro Lima,Modelagem de aprendizado de máquina: estudo 2979,9.22
+A0000260,23454,Gabriela Carvalho Oliveira,Modelagem de aprendizado de máquina: estudo 23453,9.55
+A0000291,27191,Camila Pereira Teixeira,Métodos computacionais de ecologia: estudo 27190,9.19
+A0000956,5994,Paula Barbosa Nascimento,Análise comparativa de sistemas distribuídos: estudo 5993,9.00
+A0000607,21965,Yuri Dias Ferreira,Modelagem de análise numérica: estudo 21964,9.91
+A0003028,23268,Natália Martins Gomes,Modelagem de análise numérica: estudo 23267,9.11
+A0001095,5179,Yuri Dias Vieira,Métodos computacionais de genômica: estudo 5178,9.39
+A0002364,21679,Marcos Barbosa Pereira,Análise comparativa de ecologia: estudo 21678,9.27
+A0001938,8789,Vitória Martins Gomes,Análise comparativa de segurança da informação: estudo 8788,9.21
+A0001482,12165,Larissa Dias Vieira,Estudo longitudinal de bancos de dados: estudo 12164,10.00
+A0003532,12165,Felipe Martins Almeida,Estudo longitudinal de bancos de dados: estudo 12164,9.80
+A0002631,18192,Felipe Ferreira Martins,Estudo longitudinal de controle de processos: estudo 18191,9.39
+A0003197,19532,Yuri Ribeiro Martins,Métodos computacionais de modelagem matemática: estudo 19531,9.29
+A0000299,12151,Camila Dias Pereira,Métodos computacionais de nanotecnologia: estudo 12150,10.00
+A0002581,8237,Marcos Ribeiro Oliveira,Avaliação experimental de segurança da informação: estudo 8236,9.29
+A0001977,21210,Natália Oliveira Vieira,Métodos computacionais de nanotecnologia: estudo 21209,10.00
+A0003052,13981,Felipe Martins Almeida,Avaliação experimental de aprendizado de máquina: estudo 13980,10.00
+A0003274,26307,Elisa Ferreira Silva,Avaliação experimental de modelagem matemática: estudo 26306,10.00
+A0000592,15417,Larissa Almeida Nascimento,Análise comparativa de sistemas distribuídos: estudo 15416,10.00
+A0003784,27827,Isabela Lima Ferreira,Modelagem de aprendizado de máquina: estudo 27826,9.26
+A0001391,4311,Tiago Nascimento Almeida,Avaliação experimental de biodiversidade: estudo 4310,9.16
+A0003080,17750,Tiago Teixeira Carvalho,Estudo longitudinal de robótica: estudo 17749,10.00
+A0001882,2541,Felipe Martins Teixeira,Estudo longitudinal de materiais: estudo 2540,9.42
+A0000133,7219,Elisa Pereira Vieira,Modelagem de energia renovável: estudo 7218,9.35
+A0000588,3942,Tiago Vieira Silva,Avaliação experimental de materiais: estudo 3941,9.04
+A0002041,10812,Natália Ribeiro Ferreira,Métodos computacionais de segurança da informação: estudo 10811,9.59
+A0002074,14693,Felipe Carvalho Lima,Estudo longitudinal de materiais: estudo 14692,9.56
+A0000171,1053,Otávio Almeida Nascimento,Avaliação experimental de biodiversidade: estudo 1052,9.49
+A0001842,22691,Rafael Pereira Ribeiro,Métodos computacionais de ecologia: estudo 22690,9.53
+A0001417,13818,Ana Vieira Ferreira,Modelagem de análise numérica: estudo 13817,10.00
+A0003037,13818,Marcos Lima Martins,Modelagem de análise numérica: estudo 13817,9.08
+A0003956,5952,Henrique Barbosa Vieira,Modelagem de aprendizado de máquina: estudo 5951,9.22
+A0001828,21920,Natália Oliveira Teixeira,Modelagem de sistemas distribuídos: estudo 21919,9.77
+A0000455,5333,Gabriela Dias Nascimento,Modelagem de bancos de dados: estudo 5332,9.02
+A0001066,12305,Elisa Nascimento Nascimento,Avaliação experimental de biodiversidade: estudo 12304,9.08
+A0002418,22156,João Ribeiro Oliveira,Estudo longitudinal de controle de processos: estudo 22155,10.00
+A0004000,25001,Otávio Pereira Martins,Modelagem de modelagem matemática: estudo 25000,10.00
+A0002202,10181,Henrique Carvalho Silva,Avaliação experimental de microbiologia: estudo 10180,9.60
+A0001910,17220,Felipe Oliveira Pereira,Estudo longitudinal de materiais: estudo 17219,9.31
+A0002338,26872,Rafael Oliveira Pereira,Modelagem de segurança da informação: estudo 26871,9.38
+A0000374,27297,Isabela Martins Ferreira,Avaliação experimental de sistemas distribuídos: estudo 27296,9.54
+A0003030,12815,Larissa Carvalho Nascimento,Estudo longitudinal de robótica: estudo 12814,9.17
+A0002575,3956,Rafael Silva Almeida,Estudo longitudinal de bancos de dados: estudo 3955,10.00
+A0002725,17386,Otávio Gomes Vieira,Avaliação experimental de microbiologia: estudo 17385,10.00
+A0002753,17386,João Carvalho Barbosa,Avaliação experimental de microbiologia: estudo 17385,10.00
+A0000914,19308,Marcos Gomes Gomes,Modelagem de materiais quânticos: estudo 19307,9.51
+A0001549,10070,Sofia Gomes Martins,Modelagem de ecologia: estudo 10069,9.03
+A0003256,10985,Marcos Martins Pereira,Métodos computacionais de otimização: estudo 10984,9.75
+A0003145,15548,Tiago Almeida Lima,Modelagem de aprendizado de máquina: estudo 15547,10.00
+A0001070,15864,Natália Ribeiro Silva,Análise comparativa de controle de processos: estudo 15863,9.72
+A0002074,9310,Felipe Carvalho Lima,Modelagem de controle de processos: estudo 9309,9.05
+A0002011,10444,Marcos Barbosa Martins,Modelagem de física computacional: estudo 10443,9.26
+A0000230,12394,Elisa Oliveira Gomes,Métodos computacionais de robótica: estudo 12393,9.40
+A0002689,25351,Elisa Vieira Pereira,Modelagem de otimização: estudo 25350,10.00
+A0000608,1522,Natália Almeida Carvalho,Estudo longitudinal de segurança da informação: estudo 1521,10.00
+A0000173,5441,Yuri Ferreira Oliveira,Métodos computacionais de genômica: estudo 5440,9.05
+A0003226,5441,Bruno Teixeira Ferreira,Métodos computacionais de genômica: estudo 5440,9.43
+A0000971,24959,Larissa Gomes Teixeira,Análise comparativa de energia renovável: estudo 24958,9.07
+A0002510,20428,Camila Almeida Almeida,Avaliação experimental de aprendizado de máquina: estudo 20427,9.01
+A0001897,26382,Yuri Gomes Nascimento,Estudo longitudinal de robótica: estudo 26381,9.87
+A0000039,6777,Vitória Lima Carvalho,Métodos computacionais de controle de processos: estudo 6776,10.00
+A0002226,16472,Elisa Ribeiro Carvalho,Métodos computacionais de segurança da informação: estudo 16471,9.06
+A0002401,17101,Henrique Ferreira Ribeiro,Estudo longitudinal de segurança da informação: estudo 17100,9.06
+A0001315,5529,Ana Gomes Carvalho,Estudo longitudinal de análise numérica: estudo 5528,9.42
+A0000675,15011,Daniel Oliveira Martins,Métodos computacionais de sistemas distribuídos: estudo 15010,10.00
+A0001227,15011,Isabela Gomes Silva,Métodos computacionais de sistemas distribuídos: estudo 15010,9.84
+A0001597,5203,Otávio Dias Lima,Avaliação experimental de estatística: estudo 5202,9.46
+A0001737,5203,Paula Dias Dias,Avaliação experimental de estatística: estudo 5202,10.00
+A0001656,21678,Marcos Ferreira Martins,Métodos computacionais de sistemas distribuídos: estudo 21677,10.00
+A0000626,3719,João Gomes Silva,Análise comparativa de segurança da informação: estudo 3718,9.21
+A0002148,26207,Larissa Ribeiro Nascimento,Avaliação experimental de robótica: estudo 26206,9.33
+A0002401,15328,Henrique Ferreira Ribeiro,Análise comparativa de sistemas distribuídos: estudo 15327,10.00
+A0001649,19023,Paula Teixeira Silva,Métodos computacionais de nanotecnologia: estudo 19022,9.36
+A0001269,23985,Felipe Lima Nascimento,Análise comparativa de modelagem matemática: estudo 23984,9.97
+A0001233,16396,Marcos Pereira Barbosa,Avaliação experimental de bancos de dados: estudo 16395,9.66
+A0002082,16396,Vitória Carvalho Barbosa,Avaliação experimental de bancos de dados: estudo 16395,9.82
+A0000504,27001,Vitória Almeida Martins,Avaliação experimental de óptica: estudo 27000,9.09
+A0001029,27001,Vitória Silva Pereira,Avaliação experimental de óptica: estudo 27000,9.11
+A0001144,9622,Otávio Pereira Martins,Modelagem de ecologia: estudo 9621,10.00
+A0002710,19156,Gabriela Carvalho Teixeira,Modelagem de segurança da informação: estudo 19155,9.71
+A0000658,2956,Henrique Lima Dias,Estudo longitudinal de segurança da informação: estudo 2955,10.00
+A0000736,8629,Gabriela Carvalho Martins,Estudo longitudinal de aprendizado de máquina: estudo 8628,10.00
+A0000229,20722,Daniel Vieira Carvalho,Avaliação experimental de aprendizado de máquina: estudo 20721,10.00
+A0003570,23901,Larissa Oliveira Martins,Análise comparativa de ecologia: estudo 23900,9.65
+A0000816,18101,João Almeida Barbosa,Métodos computacionais de energia renovável: estudo 18100,10.00
+A0000482,26878,Gabriela Oliveira Silva,Avaliação experimental de aprendizado de máquina: estudo 26877,9.58
+A0000587,19300,Sofia Almeida Teixeira,Modelagem de segurança da informação: estudo 19299,9.23
+A0000869,24776,Camila Teixeira Martins,Estudo longitudinal de segurança da informação: estudo 24775,10.00
+A0001747,4249,Vitória Vieira Almeida,Métodos computacionais de análise numérica: estudo 4248,9.70
+A0002007,11659,Ana Barbosa Carvalho,Análise comparativa de bancos de dados: estudo 11658,9.27
+A0002411,11659,Otávio Oliveira Nascimento,Análise comparativa de bancos de dados: estudo 11658,9.56
+A0003547,14256,Yuri Carvalho Martins,Métodos computacionais de segurança da informação: estudo 14255,9.65
+A0000920,19227,Tiago Pereira Pereira,Análise comparativa de energia renovável: estudo 19226,9.70
+A0000411,2425,Otávio Vieira Pereira,Estudo longitudinal de otimização: estudo 2424,9.87
+A0001747,11236,Vitória Vieira Almeida,Métodos computacionais de bancos de dados: estudo 11235,9.67
+A0001978,28238,Ana Vieira Martins,Modelagem de energia renovável: estudo 28237,9.61
+A0000730,4728,Marcos Gomes Ferreira,Estudo longitudinal de bancos de dados: estudo 4727,9.72
+A0003268,22232,Gabriela Nascimento Gomes,Modelagem de bancos de dados: estudo 22231,9.75
+A0000302,11534,Elisa Carvalho Nascimento,Modelagem de sistemas distribuídos: estudo 11533,9.45
+A0000833,12739,Vitória Silva Ribeiro,Métodos computacionais de ecologia: estudo 12738,10.00
+A0002526,27975,Elisa Nascimento Gomes,Modelagem de aprendizado de máquina: estudo 27974,9.22
+A0003823,27975,Paula Oliveira Gomes,Modelagem de aprendizado de máquina: estudo 27974,9.44
+A0001136,1600,Daniel Ribeiro Teixeira,Métodos computacionais de genômica: estudo 1599,10.00
+A0001444,1600,Sofia Dias Teixeira,Métodos computacionais de genômica: estudo 1599,10.00
+A0002082,8350,Vitória Carvalho Barbosa,Métodos computacionais de energia renovável: estudo 8349,10.00
+A0003874,8350,Felipe Carvalho Teixeira,Métodos computacionais de energia renovável: estudo 8349,9.95
+A0000226,9232,Bruno Martins Lima,Estudo longitudinal de aprendizado de máquina: estudo 9231,10.00
+A0002597,18485,Tiago Pereira Almeida,Métodos computacionais de materiais: estudo 18484,10.00
+A0003043,18485,Felipe Ribeiro Ribeiro,Métodos computacionais de materiais: estudo 18484,9.21
+A0003082,18485,Felipe Silva Ribeiro,Métodos computacionais de materiais: estudo 18484,9.54
+A0001876,9508,Natália Silva Barbosa,Métodos computacionais de bancos de dados: estudo 9507,9.20
+A0003795,26813,Ana Vieira Oliveira,Avaliação experimental de análise numérica: estudo 26812,9.13
+A0003207,8654,Sofia Martins Silva,Estudo longitudinal de otimização: estudo 8653,9.00
+A0002040,5765,Marcos Pereira Martins,Avaliação experimental de física computacional: estudo 5764,9.25
+A0002335,29553,Rafael Oliveira Silva,Avaliação experimental de materiais: estudo 29552,9.79
+A0003199,1214,Yuri Oliveira Martins,Avaliação experimental de segurança da informação: estudo 1213,9.70
+A0001151,9552,Tiago Teixeira Silva,Métodos computacionais de bancos de dados: estudo 9551,10.00
+A0001044,14469,Ana Vieira Almeida,Análise comparativa de bancos de dados: estudo 14468,10.00
+A0001947,14469,Vitória Martins Ribeiro,Análise comparativa de bancos de dados: estudo 14468,10.00
+A0002127,14469,Henrique Ribeiro Nascimento,Análise comparativa de bancos de dados: estudo 14468,9.95
+A0003413,23335,Otávio Pereira Ferreira,Análise comparativa de biodiversidade: estudo 23334,9.76
+A0001972,18424,Vitória Ribeiro Gomes,Avaliação experimental de aprendizado de máquina: estudo 18423,9.80
+A0000333,20872,Larissa Oliveira Vieira,Métodos computacionais de materiais: estudo 20871,10.00
+A0001910,2280,Felipe Oliveira Pereira,Métodos computacionais de modelagem matemática: estudo 2279,10.00
+A0000415,19112,Felipe Dias Martins,Modelagem de materiais: estudo 19111,9.05
+A0003832,25067,Ana Oliveira Gomes,Avaliação experimental de materiais: estudo 25066,10.00
+A0002462,21657,Henrique Ribeiro Barbosa,Modelagem de nanotecnologia: estudo 21656,9.51
+A0003806,29244,Isabela Barbosa Ribeiro,Avaliação experimental de ecologia: estudo 29243,9.42
+A0002411,17106,Otávio Oliveira Nascimento,Avaliação experimental de microbiologia: estudo 17105,9.21
+A0001263,281,Paula Teixeira Carvalho,Modelagem de sistemas distribuídos: estudo 280,9.81
+A0003558,14644,Larissa Almeida Pereira,Modelagem de sistemas distribuídos: estudo 14643,9.62
+A0003994,6381,Paula Barbosa Carvalho,Métodos computacionais de estatística: estudo 6380,9.03
+A0001912,9499,Felipe Gomes Martins,Análise comparativa de robótica: estudo 9498,9.88
+A0002928,9499,Tiago Ribeiro Ribeiro,Análise comparativa de robótica: estudo 9498,9.29
+A0001672,19312,Sofia Barbosa Martins,Avaliação experimental de robótica: estudo 19311,9.75
+A0002113,27300,Vitória Almeida Nascimento,Avaliação experimental de sistemas distribuídos: estudo 27299,10.00
+A0002016,2773,Rafael Dias Carvalho,Modelagem de controle de processos: estudo 2772,10.00
+A0001876,17483,Natália Silva Barbosa,Métodos computacionais de ecologia: estudo 17482,9.07
+A0003111,5906,Felipe Gomes Barbosa,Métodos computacionais de controle de processos: estudo 5905,9.66
+A0002754,2010,Felipe Martins Ribeiro,Análise comparativa de sistemas distribuídos: estudo 2009,10.00
+A0003189,2010,Tiago Barbosa Teixeira,Análise comparativa de sistemas distribuídos: estudo 2009,9.48
+A0000546,12685,Daniel Barbosa Silva,Estudo longitudinal de materiais: estudo 12684,10.00
+A0003227,12685,Yuri Teixeira Gomes,Estudo longitudinal de materiais: estudo 12684,9.27
+A0002154,14751,Sofia Lima Nascimento,Estudo longitudinal de segurança da informação: estudo 14750,9.29
+A0000609,17122,Yuri Ribeiro Nascimento,Modelagem de bancos de dados: estudo 17121,9.31
+A0003248,17122,Marcos Vieira Barbosa,Modelagem de bancos de dados: estudo 17121,9.29
+A0002718,18004,João Vieira Almeida,Métodos computacionais de sistemas distribuídos: estudo 18003,9.45
+A0000495,8009,Felipe Carvalho Oliveira,Análise comparativa de robótica: estudo 8008,9.92
+A0002115,24670,Gabriela Gomes Gomes,Avaliação experimental de bancos de dados: estudo 24669,9.62
+A0003071,9967,Otávio Dias Ribeiro,Métodos computacionais de bancos de dados: estudo 9966,10.00
+A0000229,19701,Daniel Vieira Carvalho,Modelagem de aprendizado de máquina: estudo 19700,9.03
+A0000086,27609,Marcos Oliveira Oliveira,Avaliação experimental de aprendizado de máquina: estudo 27608,10.00
+A0000100,15791,Felipe Silva Nascimento,Estudo longitudinal de ecologia: estudo 15790,10.00
+A0000968,17852,Camila Martins Carvalho,Avaliação experimental de bancos de dados: estudo 17851,9.32
+A0003345,1825,Otávio Oliveira Teixeira,Análise comparativa de energia renovável: estudo 1824,9.12
+A0003261,3313,Paula Lima Silva,Avaliação experimental de sistemas distribuídos: estudo 3312,9.06
+A0000246,4851,Sofia Ferreira Martins,Estudo longitudinal de microbiologia: estudo 4850,10.00
+A0003149,19016,Camila Almeida Pereira,Análise comparativa de sistemas distribuídos: estudo 19015,10.00
+A0003321,20924,Paula Ribeiro Barbosa,Análise comparativa de microbiologia: estudo 20923,9.14
+A0000782,25207,Rafael Lima Teixeira,Avaliação experimental de segurança da informação: estudo 25206,9.93
+A0003429,25207,Paula Pereira Teixeira,Avaliação experimental de segurança da informação: estudo 25206,10.00
+A0002867,26060,Elisa Ribeiro Nascimento,Estudo longitudinal de sistemas distribuídos: estudo 26059,9.82
+A0002276,3352,Camila Nascimento Teixeira,Análise comparativa de análise numérica: estudo 3351,10.00
+A0003672,7998,Otávio Ferreira Martins,Estudo longitudinal de ecologia: estudo 7997,9.05
+A0001650,24055,Paula Ribeiro Silva,Análise comparativa de bancos de dados: estudo 24054,10.00
+A0002340,8839,Sofia Ribeiro Ferreira,Modelagem de energia renovável: estudo 8838,9.36
+A0002700,5635,Yuri Lima Lima,Modelagem de estatística: estudo 5634,9.41
+A0002661,10639,Daniel Carvalho Dias,Modelagem de física computacional: estudo 10638,9.11
+A0001278,14812,Yuri Vieira Pereira,Métodos computacionais de robótica: estudo 14811,9.17
+A0003074,22552,Camila Vieira Nascimento,Estudo longitudinal de genômica: estudo 22551,10.00
+A0000600,7705,Camila Pereira Barbosa,Modelagem de ecologia: estudo 7704,9.18
+A0003625,7705,Camila Oliveira Gomes,Modelagem de ecologia: estudo 7704,9.32
+A0000450,14869,Ana Lima Ribeiro,Métodos computacionais de materiais: estudo 14868,9.04
+A0000411,15738,Otávio Vieira Pereira,Estudo longitudinal de materiais: estudo 15737,9.07
+A0000963,15738,Camila Martins Dias,Estudo longitudinal de materiais: estudo 15737,10.00
+A0001581,15738,Paula Vieira Vieira,Estudo longitudinal de materiais: estudo 15737,10.00
+A0001326,16235,Tiago Pereira Lima,Modelagem de sistemas distribuídos: estudo 16234,10.00
+A0000996,22506,Yuri Carvalho Nascimento,Métodos computacionais de energia renovável: estudo 22505,10.00
+A0000822,501,Vitória Silva Almeida,Análise comparativa de bancos de dados: estudo 500,9.04
+A0001197,28291,Otávio Pereira Silva,Análise comparativa de nanotecnologia: estudo 28290,9.00
+A0000412,28239,Henrique Lima Teixeira,Estudo longitudinal de energia renovável: estudo 28238,9.91
+A0003840,9639,João Pereira Lima,Estudo longitudinal de segurança da informação: estudo 9638,9.21
+A0001764,17669,Sofia Oliveira Silva,Estudo longitudinal de segurança da informação: estudo 17668,10.00
+A0003345,27967,Otávio Oliveira Teixeira,Análise comparativa de bancos de dados: estudo 27966,9.22
+A0002461,18438,Gabriela Dias Oliveira,Métodos computacionais de bancos de dados: estudo 18437,9.21
+A0000261,12267,Natália Oliveira Ferreira,Métodos computacionais de bancos de dados: estudo 12266,9.34
+A0001626,12267,Otávio Barbosa Nascimento,Métodos computacionais de bancos de dados: estudo 12266,9.67
+A0001888,18931,Larissa Dias Ribeiro,Métodos computacionais de robótica: estudo 18930,9.23
+A0003267,2096,Marcos Lima Barbosa,Análise comparativa de otimização: estudo 2095,9.10
+A0000289,4751,Ana Carvalho Pereira,Modelagem de controle de processos: estudo 4750,10.00
+A0000692,8712,Daniel Barbosa Barbosa,Análise comparativa de biodiversidade: estudo 8711,9.33
+A0002083,13932,Natália Oliveira Martins,Estudo longitudinal de energia renovável: estudo 13931,9.97
+A0003393,15598,Yuri Silva Vieira,Avaliação experimental de sistemas distribuídos: estudo 15597,9.27
+A0001415,27605,Natália Nascimento Ribeiro,Modelagem de microbiologia: estudo 27604,9.99
+A0003358,562,Henrique Vieira Ribeiro,Estudo longitudinal de materiais: estudo 561,9.06
+A0000293,14375,Larissa Silva Ribeiro,Estudo longitudinal de bancos de dados: estudo 14374,9.50
+A0003832,14375,Ana Oliveira Gomes,Estudo longitudinal de bancos de dados: estudo 14374,9.35
+A0003351,485,Rafael Silva Nascimento,Estudo longitudinal de nanotecnologia: estudo 484,9.39
+A0000286,19660,Ana Teixeira Lima,Modelagem de segurança da informação: estudo 19659,10.00
+A0002800,28951,Ana Gomes Gomes,Modelagem de segurança da informação: estudo 28950,9.98
+A0000935,140,Otávio Lima Martins,Estudo longitudinal de aprendizado de máquina: estudo 139,10.00
+A0002448,27648,Marcos Silva Oliveira,Métodos computacionais de energia renovável: estudo 27647,9.86
+A0002853,27648,João Martins Ferreira,Métodos computacionais de energia renovável: estudo 27647,9.82
+A0002821,27106,Natália Pereira Silva,Avaliação experimental de energia renovável: estudo 27105,9.86
+A0002871,10633,Elisa Almeida Ribeiro,Modelagem de análise numérica: estudo 10632,10.00
+A0002148,12148,Larissa Ribeiro Nascimento,Análise comparativa de física computacional: estudo 12147,9.09
+A0003285,12148,Isabela Dias Ribeiro,Análise comparativa de física computacional: estudo 12147,9.04
+A0003532,15080,Felipe Martins Almeida,Análise comparativa de robótica: estudo 15079,9.47
+A0002148,7737,Larissa Ribeiro Nascimento,Análise comparativa de biodiversidade: estudo 7736,9.88
+A0001009,10570,Gabriela Martins Ferreira,Modelagem de análise numérica: estudo 10569,9.79
+A0001463,10570,Sofia Carvalho Martins,Modelagem de análise numérica: estudo 10569,10.00
+A0001971,25238,Paula Teixeira Barbosa,Análise comparativa de otimização: estudo 25237,9.11
+A0000496,10434,Elisa Carvalho Barbosa,Modelagem de óptica: estudo 10433,9.19
+A0002643,12163,Daniel Silva Nascimento,Modelagem de genômica: estudo 12162,10.00
+A0001607,17032,Vitória Martins Martins,Avaliação experimental de bancos de dados: estudo 17031,10.00
+A0002249,1095,Ana Teixeira Pereira,Métodos computacionais de sistemas distribuídos: estudo 1094,10.00
+A0003615,1095,Natália Lima Almeida,Métodos computacionais de sistemas distribuídos: estudo 1094,10.00
+A0003184,3363,Elisa Silva Ribeiro,Avaliação experimental de aprendizado de máquina: estudo 3362,9.64
+A0001147,25529,Bruno Dias Silva,Métodos computacionais de física computacional: estudo 25528,9.32
+A0000003,26956,Natália Martins Martins,Estudo longitudinal de sistemas distribuídos: estudo 26955,9.03
+A0002513,26956,Bruno Oliveira Vieira,Estudo longitudinal de sistemas distribuídos: estudo 26955,9.01
+A0003976,5697,Sofia Nascimento Nascimento,Análise comparativa de óptica: estudo 5696,10.00
+A0002853,6629,João Martins Ferreira,Avaliação experimental de materiais: estudo 6628,9.71
+A0002095,24598,João Nascimento Oliveira,Métodos computacionais de segurança da informação: estudo 24597,9.33
+A0002723,8991,Ana Ferreira Lima,Análise comparativa de sistemas distribuídos: estudo 8990,9.07
+A0002387,26429,Marcos Dias Almeida,Análise comparativa de sistemas distribuídos: estudo 26428,9.03
+A0003457,26429,Elisa Vieira Gomes,Análise comparativa de sistemas distribuídos: estudo 26428,10.00
+A0002466,27075,Bruno Martins Teixeira,Métodos computacionais de materiais: estudo 27074,10.00
+A0002930,29614,Tiago Teixeira Carvalho,Métodos computacionais de física computacional: estudo 29613,9.02
+A0003760,11691,João Ferreira Almeida,Análise comparativa de segurança da informação: estudo 11690,9.39
+A0000921,2780,Larissa Ribeiro Ribeiro,Avaliação experimental de sistemas distribuídos: estudo 2779,9.32
+A0001316,2780,Elisa Vieira Carvalho,Avaliação experimental de sistemas distribuídos: estudo 2779,9.08
+A0001005,21879,Henrique Ferreira Silva,Avaliação experimental de ecologia: estudo 21878,9.99
+A0000383,27809,Tiago Teixeira Ribeiro,Análise comparativa de segurança da informação: estudo 27808,9.41
+A0000592,24493,Larissa Almeida Nascimento,Métodos computacionais de sistemas distribuídos: estudo 24492,9.21
+A0001054,24493,Larissa Dias Lima,Métodos computacionais de sistemas distribuídos: estudo 24492,9.98
+A0000210,4906,Yuri Martins Pereira,Avaliação experimental de otimização: estudo 4905,9.66
+A0003628,4906,Rafael Carvalho Nascimento,Avaliação experimental de otimização: estudo 4905,10.00
+A0000259,4658,Otávio Oliveira Carvalho,Métodos computacionais de bancos de dados: estudo 4657,10.00
+A0000680,4658,Ana Dias Nascimento,Métodos computacionais de bancos de dados: estudo 4657,9.64
+A0002105,9864,Otávio Lima Pereira,Avaliação experimental de estatística: estudo 9863,9.89
+A0001552,21117,Otávio Almeida Pereira,Métodos computacionais de nanotecnologia: estudo 21116,10.00
+A0001007,6769,Tiago Lima Carvalho,Avaliação experimental de segurança da informação: estudo 6768,9.66
+A0003863,22570,Bruno Martins Vieira,Métodos computacionais de energia renovável: estudo 22569,10.00
+A0002850,12464,Sofia Gomes Ferreira,Modelagem de aprendizado de máquina: estudo 12463,9.03
+A0000622,12938,Bruno Nascimento Barbosa,Avaliação experimental de sistemas distribuídos: estudo 12937,10.00
+A0002871,12938,Elisa Almeida Ribeiro,Avaliação experimental de sistemas distribuídos: estudo 12937,10.00
+A0002379,15445,Felipe Silva Nascimento,Avaliação experimental de materiais quânticos: estudo 15444,9.39
+A0000436,25939,Felipe Nascimento Almeida,Métodos computacionais de biodiversidade: estudo 25938,9.44
+A0002691,25939,Camila Vieira Silva,Métodos computacionais de biodiversidade: estudo 25938,9.03
+A0003048,16584,Tiago Vieira Ribeiro,Análise comparativa de modelagem matemática: estudo 16583,9.74
+A0001079,19061,João Vieira Gomes,Modelagem de robótica: estudo 19060,10.00
+A0003731,25833,Otávio Almeida Nascimento,Análise comparativa de biodiversidade: estudo 25832,9.65
+A0000207,2381,Yuri Gomes Almeida,Modelagem de robótica: estudo 2380,10.00
+A0001351,8442,Paula Silva Gomes,Análise comparativa de estatística: estudo 8441,9.88
+A0001821,6571,Gabriela Oliveira Martins,Modelagem de modelagem matemática: estudo 6570,9.57
+A0003349,17925,Rafael Teixeira Lima,Modelagem de materiais: estudo 17924,9.09
+A0002179,6132,Henrique Pereira Nascimento,Estudo longitudinal de óptica: estudo 6131,9.05
+A0001285,17486,Rafael Nascimento Ferreira,Análise comparativa de microbiologia: estudo 17485,9.71
+A0002490,4687,Larissa Ferreira Martins,Análise comparativa de microbiologia: estudo 4686,10.00
+A0003037,8633,Marcos Lima Martins,Avaliação experimental de materiais quânticos: estudo 8632,9.38
+A0002910,8459,Tiago Gomes Oliveira,Estudo longitudinal de aprendizado de máquina: estudo 8458,9.64
+A0003258,14461,Rafael Nascimento Pereira,Estudo longitudinal de segurança da informação: estudo 14460,10.00
+A0000597,26671,Felipe Nascimento Oliveira,Análise comparativa de controle de processos: estudo 26670,9.67
+A0003950,26671,João Nascimento Martins,Análise comparativa de controle de processos: estudo 26670,9.20
+A0002583,29871,Otávio Gomes Ferreira,Modelagem de aprendizado de máquina: estudo 29870,10.00
+A0002597,22798,Tiago Pereira Almeida,Avaliação experimental de nanotecnologia: estudo 22797,9.63
+A0003743,8367,Rafael Dias Nascimento,Análise comparativa de modelagem matemática: estudo 8366,9.10
+A0001861,16906,Marcos Teixeira Ribeiro,Estudo longitudinal de segurança da informação: estudo 16905,9.59
+A0002309,16906,Otávio Nascimento Oliveira,Estudo longitudinal de segurança da informação: estudo 16905,9.20
+A0002871,16906,Elisa Almeida Ribeiro,Estudo longitudinal de segurança da informação: estudo 16905,10.00
+A0001109,17772,Elisa Ribeiro Gomes,Análise comparativa de aprendizado de máquina: estudo 17771,9.38
+A0002927,23085,Sofia Dias Vieira,Modelagem de energia renovável: estudo 23084,9.01
+A0002700,1451,Yuri Lima Lima,Modelagem de robótica: estudo 1450,9.65
+A0002753,18783,João Carvalho Barbosa,Análise comparativa de bancos de dados: estudo 18782,9.78
+A0003702,18783,João Dias Ferreira,Análise comparativa de bancos de dados: estudo 18782,9.52
+A0003125,10682,Natália Almeida Martins,Análise comparativa de segurança da informação: estudo 10681,10.00
+A0003950,10682,João Nascimento Martins,Análise comparativa de segurança da informação: estudo 10681,9.36
+A0000175,11464,Bruno Teixeira Barbosa,Métodos computacionais de materiais: estudo 11463,9.59
+A0001972,11464,Vitória Ribeiro Gomes,Métodos computacionais de materiais: estudo 11463,9.46
+A0002493,13671,Camila Oliveira Ribeiro,Modelagem de microbiologia: estudo 13670,9.53
+A0000325,29802,Daniel Silva Gomes,Avaliação experimental de bancos de dados: estudo 29801,10.00
+A0002581,29802,Marcos Ribeiro Oliveira,Avaliação experimental de bancos de dados: estudo 29801,9.63
+A0002041,20889,Natália Ribeiro Ferreira,Estudo longitudinal de controle de processos: estudo 20888,9.01
+A0001499,3754,Gabriela Ferreira Oliveira,Análise comparativa de controle de processos: estudo 3753,9.24
+A0002213,9935,Elisa Silva Barbosa,Avaliação experimental de ecologia: estudo 9934,9.71
+A0002002,24557,Larissa Barbosa Almeida,Métodos computacionais de genômica: estudo 24556,9.05
+A0000231,26896,Elisa Oliveira Gomes,Métodos computacionais de robótica: estudo 26895,10.00
+A0002580,28278,Yuri Ferreira Pereira,Análise comparativa de materiais: estudo 28277,9.01
+A0000192,24945,Ana Oliveira Silva,Avaliação experimental de bancos de dados: estudo 24944,9.83
+A0000635,3106,Felipe Dias Pereira,Estudo longitudinal de bancos de dados: estudo 3105,10.00
+A0002373,10338,Sofia Carvalho Barbosa,Métodos computacionais de aprendizado de máquina: estudo 10337,10.00
+A0002296,14879,Rafael Vieira Almeida,Análise comparativa de bancos de dados: estudo 14878,9.23
+A0003639,16829,Marcos Vieira Gomes,Métodos computacionais de aprendizado de máquina: estudo 16828,9.40
+A0002154,1220,Sofia Lima Nascimento,Métodos computacionais de otimização: estudo 1219,9.60
+A0002337,18087,Isabela Ferreira Gomes,Modelagem de óptica: estudo 18086,9.20
+A0002975,18087,Henrique Vieira Dias,Modelagem de óptica: estudo 18086,9.61
+A0002107,22438,Elisa Almeida Teixeira,Avaliação experimental de materiais: estudo 22437,9.01
+A0001146,24211,Elisa Oliveira Lima,Avaliação experimental de bancos de dados: estudo 24210,9.03
+A0003296,24617,Paula Oliveira Barbosa,Modelagem de energia renovável: estudo 24616,9.32
+A0002012,7577,Tiago Lima Gomes,Modelagem de aprendizado de máquina: estudo 7576,10.00
+A0003059,13012,Isabela Lima Ribeiro,Avaliação experimental de nanotecnologia: estudo 13011,10.00
+A0000704,14506,Camila Oliveira Gomes,Análise comparativa de sistemas distribuídos: estudo 14505,9.04
+A0000086,20822,Marcos Oliveira Oliveira,Métodos computacionais de ecologia: estudo 20821,9.06
+A0001136,25826,Daniel Ribeiro Teixeira,Estudo longitudinal de bancos de dados: estudo 25825,9.34
+A0000713,57,Felipe Ferreira Barbosa,Modelagem de aprendizado de máquina: estudo 56,10.00
+A0000766,4259,Larissa Carvalho Silva,Estudo longitudinal de nanotecnologia: estudo 4258,9.35
+A0003788,25919,Ana Martins Martins,Avaliação experimental de energia renovável: estudo 25918,10.00
+A0000386,29154,João Ferreira Pereira,Métodos computacionais de sistemas distribuídos: estudo 29153,9.08
+A0001734,29154,Marcos Almeida Carvalho,Métodos computacionais de sistemas distribuídos: estudo 29153,10.00
+A0001940,29154,Yuri Ferreira Lima,Métodos computacionais de sistemas distribuídos: estudo 29153,9.19
+A0002558,25541,Isabela Teixeira Gomes,Modelagem de controle de processos: estudo 25540,9.69
+A0004000,20487,Otávio Pereira Martins,Avaliação experimental de ecologia: estudo 20486,9.02
+A0001067,23853,Isabela Teixeira Pereira,Estudo longitudinal de segurança da informação: estudo 23852,10.00
+A0001585,23853,Elisa Vieira Barbosa,Estudo longitudinal de segurança da informação: estudo 23852,9.08
+A0003908,2383,Sofia Oliveira Ferreira,Métodos computacionais de energia renovável: estudo 2382,10.00
+A0002772,7318,Henrique Nascimento Almeida,Estudo longitudinal de segurança da informação: estudo 7317,10.00
+A0000501,20014,Daniel Lima Gomes,Estudo longitudinal de biodiversidade: estudo 20013,9.12
+A0003498,2801,Gabriela Silva Lima,Avaliação experimental de materiais: estudo 2800,9.74
+A0003994,3300,Paula Barbosa Carvalho,Modelagem de bancos de dados: estudo 3299,9.69
+A0000436,23292,Felipe Nascimento Almeida,Modelagem de sistemas distribuídos: estudo 23291,9.19
+A0000742,23292,Larissa Martins Ferreira,Modelagem de sistemas distribuídos: estudo 23291,9.87
+A0002789,8495,Yuri Dias Gomes,Modelagem de robótica: estudo 8494,9.97
+A0000633,8477,Natália Silva Gomes,Estudo longitudinal de controle de processos: estudo 8476,9.31
+A0001727,8477,Gabriela Barbosa Teixeira,Estudo longitudinal de controle de processos: estudo 8476,9.31
+A0003612,24318,Daniel Pereira Silva,Métodos computacionais de modelagem matemática: estudo 24317,10.00
+A0000539,1261,Paula Pereira Martins,Estudo longitudinal de ecologia: estudo 1260,9.04
+A0001008,23282,João Barbosa Almeida,Modelagem de otimização: estudo 23281,10.00
+A0002667,3068,João Ferreira Pereira,Estudo longitudinal de otimização: estudo 3067,9.81
+A0000750,8721,Rafael Teixeira Ribeiro,Métodos computacionais de controle de processos: estudo 8720,9.20
+A0002257,13679,Larissa Martins Almeida,Modelagem de nanotecnologia: estudo 13678,10.00
+A0003580,13679,Elisa Ferreira Martins,Modelagem de nanotecnologia: estudo 13678,9.32
+A0000231,25087,Elisa Oliveira Gomes,Estudo longitudinal de energia renovável: estudo 25086,9.39
+A0000271,13889,Paula Teixeira Barbosa,Modelagem de robótica: estudo 13888,9.53
+A0000472,3378,João Oliveira Vieira,Métodos computacionais de materiais quânticos: estudo 3377,9.54
+A0000670,18900,Henrique Ribeiro Ferreira,Estudo longitudinal de aprendizado de máquina: estudo 18899,9.58
+A0000420,28009,João Carvalho Almeida,Modelagem de energia renovável: estudo 28008,9.18
+A0003061,19786,Larissa Ribeiro Gomes,Estudo longitudinal de robótica: estudo 19785,10.00
+A0000620,20800,Elisa Carvalho Martins,Métodos computacionais de aprendizado de máquina: estudo 20799,9.49
+A0002201,20800,João Pereira Lima,Métodos computacionais de aprendizado de máquina: estudo 20799,9.59
+A0000779,9893,Felipe Martins Silva,Estudo longitudinal de genômica: estudo 9892,10.00
+A0002429,12435,Marcos Gomes Martins,Métodos computacionais de materiais quânticos: estudo 12434,10.00
+A0001552,644,Otávio Almeida Pereira,Avaliação experimental de modelagem matemática: estudo 643,10.00
+A0003370,644,Henrique Teixeira Silva,Avaliação experimental de modelagem matemática: estudo 643,9.37
+A0002005,27141,Isabela Silva Ferreira,Modelagem de bancos de dados: estudo 27140,10.00
+A0003995,6918,Larissa Carvalho Ferreira,Avaliação experimental de robótica: estudo 6917,9.56
+A0000290,8695,Larissa Ribeiro Gomes,Avaliação experimental de microbiologia: estudo 8694,9.30
+A0002012,15502,Tiago Lima Gomes,Estudo longitudinal de segurança da informação: estudo 15501,10.00
+A0002904,14490,Elisa Ribeiro Pereira,Métodos computacionais de óptica: estudo 14489,9.07
+A0003754,15132,Bruno Martins Martins,Avaliação experimental de segurança da informação: estudo 15131,9.36
+A0002735,22806,Marcos Almeida Dias,Métodos computacionais de ecologia: estudo 22805,10.00
+A0002916,24083,Felipe Teixeira Martins,Análise comparativa de sistemas distribuídos: estudo 24082,10.00
+A0003921,15984,Otávio Vieira Ferreira,Métodos computacionais de bancos de dados: estudo 15983,9.07
+A0003663,18345,Larissa Almeida Silva,Avaliação experimental de ecologia: estudo 18344,9.61
+A0002502,2960,Daniel Almeida Pereira,Métodos computacionais de segurança da informação: estudo 2959,10.00
+A0001615,15519,Henrique Almeida Oliveira,Análise comparativa de segurança da informação: estudo 15518,10.00
+A0002316,19469,Otávio Silva Dias,Análise comparativa de bancos de dados: estudo 19468,9.13
+A0001491,28973,Camila Silva Ribeiro,Avaliação experimental de bancos de dados: estudo 28972,10.00
+A0001256,3434,Gabriela Barbosa Teixeira,Avaliação experimental de otimização: estudo 3433,9.00
+A0000160,4075,Yuri Lima Silva,Modelagem de nanotecnologia: estudo 4074,10.00
+A0000156,5097,Paula Pereira Vieira,Modelagem de modelagem matemática: estudo 5096,9.54
+A0001377,5097,Paula Teixeira Dias,Modelagem de modelagem matemática: estudo 5096,10.00
+A0002136,22636,Henrique Ferreira Carvalho,Análise comparativa de genômica: estudo 22635,10.00
+A0002081,10934,Sofia Oliveira Lima,Avaliação experimental de robótica: estudo 10933,10.00
+A0002513,25966,Bruno Oliveira Vieira,Análise comparativa de controle de processos: estudo 25965,9.43
+A0002099,27214,Natália Vieira Almeida,Modelagem de genômica: estudo 27213,9.44
+A0003479,4890,Larissa Almeida Pereira,Modelagem de estatística: estudo 4889,9.68
+A0002749,9933,Paula Nascimento Ferreira,Estudo longitudinal de materiais quânticos: estudo 9932,9.42
+A0003633,23377,Vitória Vieira Ribeiro,Análise comparativa de materiais: estudo 23376,10.00
+A0000017,23492,Paula Lima Barbosa,Métodos computacionais de aprendizado de máquina: estudo 23491,9.76
+A0000204,17214,Sofia Vieira Barbosa,Análise comparativa de estatística: estudo 17213,9.08
+A0002581,17214,Marcos Ribeiro Oliveira,Análise comparativa de estatística: estudo 17213,10.00
+A0000249,17818,Rafael Almeida Ferreira,Estudo longitudinal de segurança da informação: estudo 17817,9.43
+A0003726,17818,Bruno Ferreira Martins,Estudo longitudinal de segurança da informação: estudo 17817,10.00
+A0002414,27860,Isabela Lima Ferreira,Análise comparativa de robótica: estudo 27859,10.00
+A0002715,9138,Daniel Nascimento Almeida,Análise comparativa de bancos de dados: estudo 9137,9.34
+A0001350,14133,Camila Ferreira Carvalho,Métodos computacionais de bancos de dados: estudo 14132,10.00
+A0002358,14133,Sofia Vieira Nascimento,Métodos computacionais de bancos de dados: estudo 14132,10.00
+A0000848,3067,Larissa Teixeira Pereira,Análise comparativa de robótica: estudo 3066,9.19
+A0000920,17056,Tiago Pereira Pereira,Modelagem de física computacional: estudo 17055,9.59
+A0003536,8711,Natália Ribeiro Barbosa,Análise comparativa de sistemas distribuídos: estudo 8710,10.00
+A0002910,14892,Tiago Gomes Oliveira,Análise comparativa de energia renovável: estudo 14891,9.27
+A0002307,22033,Yuri Martins Silva,Modelagem de otimização: estudo 22032,9.25
+A0002661,27112,Daniel Carvalho Dias,Análise comparativa de sistemas distribuídos: estudo 27111,9.89
+A0000612,15084,Isabela Lima Gomes,Modelagem de energia renovável: estudo 15083,10.00
+A0001256,15084,Gabriela Barbosa Teixeira,Modelagem de energia renovável: estudo 15083,10.00
+A0001161,14993,Otávio Lima Oliveira,Análise comparativa de robótica: estudo 14992,9.86
+A0003649,18426,Rafael Lima Oliveira,Avaliação experimental de materiais quânticos: estudo 18425,9.95
+A0001351,22511,Paula Silva Gomes,Métodos computacionais de energia renovável: estudo 22510,9.13
+A0000059,25467,Vitória Ferreira Ribeiro,Avaliação experimental de segurança da informação: estudo 25466,9.61
+A0002309,11419,Otávio Nascimento Oliveira,Estudo longitudinal de biodiversidade: estudo 11418,9.18
+A0001008,16766,João Barbosa Almeida,Avaliação experimental de sistemas distribuídos: estudo 16765,10.00
+A0000607,25995,Yuri Dias Ferreira,Estudo longitudinal de ecologia: estudo 25994,9.06
+A0003875,27220,Paula Nascimento Ribeiro,Análise comparativa de otimização: estudo 27219,9.70
+A0000468,16323,Camila Pereira Silva,Modelagem de materiais: estudo 16322,9.04
+A0001067,23136,Isabela Teixeira Pereira,Modelagem de aprendizado de máquina: estudo 23135,10.00
+A0002555,10101,Larissa Barbosa Oliveira,Modelagem de bancos de dados: estudo 10100,9.23
+A0002608,10101,Gabriela Nascimento Pereira,Modelagem de bancos de dados: estudo 10100,9.56
+A0001759,10043,Felipe Barbosa Carvalho,Análise comparativa de análise numérica: estudo 10042,9.33
+A0003043,10043,Felipe Ribeiro Ribeiro,Análise comparativa de análise numérica: estudo 10042,9.21
+A0003917,24474,Elisa Dias Ribeiro,Estudo longitudinal de energia renovável: estudo 24473,9.03
+A0002941,8195,Marcos Vieira Ribeiro,Modelagem de sistemas distribuídos: estudo 8194,9.56
+A0001793,12384,Elisa Dias Dias,Avaliação experimental de materiais quânticos: estudo 12383,10.00
+A0002941,12384,Marcos Vieira Ribeiro,Avaliação experimental de materiais quânticos: estudo 12383,9.36
+A0003307,29104,Tiago Oliveira Silva,Modelagem de aprendizado de máquina: estudo 29103,9.03
+A0002375,3793,Sofia Martins Lima,Métodos computacionais de materiais: estudo 3792,9.41
+A0000095,1609,Daniel Vieira Almeida,Métodos computacionais de bancos de dados: estudo 1608,9.14
+A0002643,24351,Daniel Silva Nascimento,Modelagem de controle de processos: estudo 24350,9.69
+A0003695,3138,Bruno Teixeira Martins,Estudo longitudinal de sistemas distribuídos: estudo 3137,9.08
+A0002718,26924,João Vieira Almeida,Estudo longitudinal de análise numérica: estudo 26923,9.73
+A0000250,4593,Rafael Almeida Vieira,Estudo longitudinal de controle de processos: estudo 4592,10.00
+A0002545,8232,Elisa Oliveira Carvalho,Métodos computacionais de sistemas distribuídos: estudo 8231,9.98
+A0000690,13519,Otávio Vieira Pereira,Métodos computacionais de bancos de dados: estudo 13518,10.00
+A0003745,17514,Bruno Teixeira Nascimento,Estudo longitudinal de sistemas distribuídos: estudo 17513,10.00
+A0001410,17680,Sofia Silva Martins,Métodos computacionais de nanotecnologia: estudo 17679,10.00
+A0003112,28589,Bruno Barbosa Carvalho,Métodos computacionais de controle de processos: estudo 28588,10.00
+A0000671,15572,Sofia Lima Gomes,Modelagem de biodiversidade: estudo 15571,9.43
+A0003400,15572,João Silva Pereira,Modelagem de biodiversidade: estudo 15571,9.92
+A0000183,18550,Isabela Gomes Almeida,Métodos computacionais de robótica: estudo 18549,10.00
+A0001987,18550,Yuri Silva Silva,Métodos computacionais de robótica: estudo 18549,9.88
+A0000002,11038,Daniel Ferreira Teixeira,Avaliação experimental de otimização: estudo 11037,10.00
+A0002257,27591,Larissa Martins Almeida,Modelagem de bancos de dados: estudo 27590,9.89
+A0000642,10866,Tiago Carvalho Silva,Modelagem de segurança da informação: estudo 10865,9.32
+A0001358,10866,Felipe Ribeiro Oliveira,Modelagem de segurança da informação: estudo 10865,9.07
+A0002982,10970,Marcos Almeida Almeida,Avaliação experimental de biodiversidade: estudo 10969,10.00
+A0003739,10970,Camila Gomes Oliveira,Avaliação experimental de biodiversidade: estudo 10969,10.00
+A0001535,6644,Ana Gomes Gomes,Modelagem de biodiversidade: estudo 6643,9.48
+A0001783,20143,Larissa Gomes Almeida,Estudo longitudinal de robótica: estudo 20142,10.00
+A0000250,24879,Rafael Almeida Vieira,Métodos computacionais de materiais: estudo 24878,9.05
+A0000554,13310,Larissa Almeida Barbosa,Análise comparativa de robótica: estudo 13309,10.00
+A0003894,13371,Marcos Lima Barbosa,Estudo longitudinal de materiais: estudo 13370,10.00
+A0003660,25681,Camila Vieira Pereira,Métodos computacionais de análise numérica: estudo 25680,9.49
+A0003540,6081,Yuri Carvalho Carvalho,Avaliação experimental de sistemas distribuídos: estudo 6080,9.00
+A0000972,26635,Rafael Gomes Barbosa,Análise comparativa de energia renovável: estudo 26634,9.54
+A0000505,24061,Bruno Vieira Ribeiro,Avaliação experimental de física computacional: estudo 24060,9.30
+A0001794,3256,Rafael Carvalho Oliveira,Métodos computacionais de otimização: estudo 3255,9.03
+A0002825,10712,Paula Gomes Nascimento,Avaliação experimental de materiais: estudo 10711,10.00
+A0001819,4949,Natália Teixeira Nascimento,Análise comparativa de sistemas distribuídos: estudo 4948,9.10
+A0001567,26708,João Pereira Barbosa,Modelagem de estatística: estudo 26707,9.57
+A0001789,18036,Marcos Almeida Almeida,Métodos computacionais de robótica: estudo 18035,9.24
+A0002941,13918,Marcos Vieira Ribeiro,Análise comparativa de bancos de dados: estudo 13917,9.24
+A0001033,17029,Rafael Carvalho Teixeira,Avaliação experimental de genômica: estudo 17028,9.52
+A0001031,18248,Yuri Nascimento Oliveira,Estudo longitudinal de robótica: estudo 18247,9.24
+A0002630,21904,Rafael Martins Ferreira,Estudo longitudinal de materiais quânticos: estudo 21903,9.92
+A0001467,25000,Ana Almeida Oliveira,Modelagem de robótica: estudo 24999,9.46
+A0000399,13412,Vitória Teixeira Ribeiro,Análise comparativa de nanotecnologia: estudo 13411,9.15
+A0000658,10790,Henrique Lima Dias,Análise comparativa de robótica: estudo 10789,9.75
+A0000009,17152,Elisa Martins Martins,Estudo longitudinal de estatística: estudo 17151,9.62
+A0000545,17152,Isabela Oliveira Martins,Estudo longitudinal de estatística: estudo 17151,9.52
+A0001418,21221,Natália Dias Pereira,Avaliação experimental de genômica: estudo 21220,9.55
+A0002886,676,Rafael Martins Barbosa,Análise comparativa de robótica: estudo 675,9.27
+A0003416,28647,João Pereira Almeida,Modelagem de microbiologia: estudo 28646,10.00
+A0001747,4801,Vitória Vieira Almeida,Análise comparativa de sistemas distribuídos: estudo 4800,10.00
+A0000229,21969,Daniel Vieira Carvalho,Modelagem de bancos de dados: estudo 21968,10.00
+A0001019,19421,Vitória Barbosa Vieira,Análise comparativa de materiais: estudo 19420,9.77
+A0001934,19421,Paula Gomes Teixeira,Análise comparativa de materiais: estudo 19420,9.24
+A0002604,5904,Sofia Gomes Oliveira,Modelagem de energia renovável: estudo 5903,9.00
+A0000880,17678,Camila Ferreira Ferreira,Métodos computacionais de sistemas distribuídos: estudo 17677,10.00
+A0001215,293,Isabela Almeida Nascimento,Modelagem de sistemas distribuídos: estudo 292,9.23
+A0000136,646,Vitória Silva Pereira,Modelagem de aprendizado de máquina: estudo 645,9.33
+A0000940,25025,João Barbosa Nascimento,Estudo longitudinal de bancos de dados: estudo 25024,9.09
+A0000822,29071,Vitória Silva Almeida,Modelagem de ecologia: estudo 29070,10.00
+A0001415,11974,Natália Nascimento Ribeiro,Avaliação experimental de otimização: estudo 11973,10.00
+A0002035,1579,Gabriela Barbosa Dias,Avaliação experimental de controle de processos: estudo 1578,10.00
+A0001535,9816,Ana Gomes Gomes,Estudo longitudinal de genômica: estudo 9815,9.66
+A0001839,17061,Felipe Dias Lima,Modelagem de energia renovável: estudo 17060,9.35
+A0003852,20934,João Carvalho Ribeiro,Estudo longitudinal de aprendizado de máquina: estudo 20933,9.50
+A0002444,9078,Daniel Vieira Pereira,Métodos computacionais de segurança da informação: estudo 9077,9.69
+A0001076,9268,Camila Ferreira Dias,Avaliação experimental de ecologia: estudo 9267,9.18
+A0003273,9268,Gabriela Ribeiro Barbosa,Avaliação experimental de ecologia: estudo 9267,9.68
+A0000988,21649,Gabriela Ferreira Barbosa,Avaliação experimental de controle de processos: estudo 21648,9.32
+A0002691,28678,Camila Vieira Silva,Estudo longitudinal de nanotecnologia: estudo 28677,9.11
+A0002853,23690,João Martins Ferreira,Métodos computacionais de bancos de dados: estudo 23689,9.97
+A0000135,22132,Paula Martins Ribeiro,Análise comparativa de controle de processos: estudo 22131,10.00
+A0002049,23957,Elisa Teixeira Dias,Estudo longitudinal de estatística: estudo 23956,10.00
+A0003843,7293,Marcos Nascimento Pereira,Avaliação experimental de aprendizado de máquina: estudo 7292,9.79
+A0003421,7639,Camila Pereira Vieira,Análise comparativa de ecologia: estudo 7638,9.27
+A0000192,10897,Ana Oliveira Silva,Avaliação experimental de segurança da informação: estudo 10896,9.78
+A0001480,25301,Yuri Silva Dias,Métodos computacionais de controle de processos: estudo 25300,9.63
+A0002765,7057,Yuri Lima Ribeiro,Estudo longitudinal de análise numérica: estudo 7056,10.00
+A0003550,7936,Camila Dias Nascimento,Estudo longitudinal de segurança da informação: estudo 7935,10.00
+A0003580,26194,Elisa Ferreira Martins,Modelagem de estatística: estudo 26193,9.02
+A0000780,16513,Natália Almeida Vieira,Modelagem de segurança da informação: estudo 16512,9.02
+A0000003,24067,Natália Martins Martins,Métodos computacionais de robótica: estudo 24066,9.04
+A0000782,24067,Rafael Lima Teixeira,Métodos computacionais de robótica: estudo 24066,9.16
+A0002110,29105,Henrique Carvalho Ferreira,Avaliação experimental de controle de processos: estudo 29104,9.33
+A0001747,4146,Vitória Vieira Almeida,Métodos computacionais de otimização: estudo 4145,9.21
+A0001215,23057,Isabela Almeida Nascimento,Estudo longitudinal de bancos de dados: estudo 23056,9.67
+A0000469,29629,Paula Silva Gomes,Modelagem de energia renovável: estudo 29628,9.37
+A0001684,7360,Otávio Nascimento Lima,Modelagem de aprendizado de máquina: estudo 7359,9.24
+A0002035,9059,Gabriela Barbosa Dias,Análise comparativa de nanotecnologia: estudo 9058,10.00
+A0002877,22074,Marcos Almeida Vieira,Estudo longitudinal de aprendizado de máquina: estudo 22073,10.00
+A0001538,4671,Camila Vieira Almeida,Análise comparativa de modelagem matemática: estudo 4670,9.36
+A0003739,19692,Camila Gomes Oliveira,Avaliação experimental de robótica: estudo 19691,9.17
+A0000958,5148,Rafael Nascimento Dias,Avaliação experimental de aprendizado de máquina: estudo 5147,9.52
+A0002379,17654,Felipe Silva Nascimento,Avaliação experimental de robótica: estudo 17653,9.21
+A0000187,19611,João Teixeira Vieira,Avaliação experimental de robótica: estudo 19610,10.00
+A0003227,19611,Yuri Teixeira Gomes,Avaliação experimental de robótica: estudo 19610,10.00
+A0002285,7970,Otávio Dias Barbosa,Estudo longitudinal de materiais: estudo 7969,10.00
+A0002338,12878,Rafael Oliveira Pereira,Métodos computacionais de modelagem matemática: estudo 12877,10.00
+A0003260,14908,Rafael Oliveira Oliveira,Modelagem de energia renovável: estudo 14907,10.00
+A0003278,14908,Rafael Ribeiro Nascimento,Modelagem de energia renovável: estudo 14907,9.45
+A0002923,15732,Camila Barbosa Almeida,Métodos computacionais de segurança da informação: estudo 15731,10.00
+A0003843,21563,Marcos Nascimento Pereira,Avaliação experimental de ecologia: estudo 21562,9.07
+A0000289,6842,Ana Carvalho Pereira,Avaliação experimental de ecologia: estudo 6841,10.00
+A0003045,8129,Isabela Ferreira Almeida,Avaliação experimental de energia renovável: estudo 8128,9.96
+A0001391,22983,Tiago Nascimento Almeida,Métodos computacionais de segurança da informação: estudo 22982,9.02
+A0002721,9136,Camila Pereira Dias,Estudo longitudinal de materiais: estudo 9135,9.17
+A0001940,17902,Yuri Ferreira Lima,Métodos computacionais de bancos de dados: estudo 17901,9.26
+A0001277,6821,Otávio Ribeiro Nascimento,Análise comparativa de robótica: estudo 6820,9.16
+A0000067,7948,Bruno Carvalho Barbosa,Análise comparativa de genômica: estudo 7947,10.00
+A0001006,3674,Otávio Dias Nascimento,Análise comparativa de bancos de dados: estudo 3673,10.00
+A0001642,3674,Paula Lima Lima,Análise comparativa de bancos de dados: estudo 3673,9.17
+A0003708,9416,Felipe Lima Nascimento,Métodos computacionais de controle de processos: estudo 9415,9.29
+A0000021,1165,Marcos Oliveira Dias,Análise comparativa de física computacional: estudo 1164,9.63
+A0002124,8141,Bruno Martins Gomes,Análise comparativa de biodiversidade: estudo 8140,10.00
+A0003779,8141,Ana Teixeira Almeida,Análise comparativa de biodiversidade: estudo 8140,9.52
+A0003187,19139,Larissa Barbosa Barbosa,Análise comparativa de bancos de dados: estudo 19138,10.00
+A0001571,20195,Elisa Oliveira Ferreira,Estudo longitudinal de otimização: estudo 20194,9.52
+A0000256,29816,Henrique Martins Lima,Avaliação experimental de física computacional: estudo 29815,9.67
+A0003694,29816,Bruno Ferreira Almeida,Avaliação experimental de física computacional: estudo 29815,10.00
+A0000227,24499,Otávio Ribeiro Dias,Modelagem de energia renovável: estudo 24498,9.43
+A0001206,24499,Gabriela Ribeiro Pereira,Modelagem de energia renovável: estudo 24498,9.35
+A0003377,3143,Bruno Oliveira Barbosa,Avaliação experimental de materiais quânticos: estudo 3142,9.13
+A0001888,3374,Larissa Dias Ribeiro,Análise comparativa de aprendizado de máquina: estudo 3373,10.00
+A0000187,28089,João Teixeira Vieira,Análise comparativa de genômica: estudo 28088,9.59
+A0003152,28089,Isabela Silva Ferreira,Análise comparativa de genômica: estudo 28088,9.05
+A0001288,6626,Natália Ribeiro Teixeira,Métodos computacionais de materiais quânticos: estudo 6625,9.67
+A0003714,9882,Otávio Lima Vieira,Avaliação experimental de sistemas distribuídos: estudo 9881,10.00
+A0003556,18549,Yuri Carvalho Dias,Modelagem de segurança da informação: estudo 18548,10.00
+A0002113,16296,Vitória Almeida Nascimento,Modelagem de controle de processos: estudo 16295,10.00
+A0003054,19555,Paula Almeida Almeida,Estudo longitudinal de segurança da informação: estudo 19554,10.00
+A0002575,27329,Rafael Silva Almeida,Análise comparativa de aprendizado de máquina: estudo 27328,9.13
+A0002559,27922,Rafael Gomes Gomes,Avaliação experimental de genômica: estudo 27921,9.20
+A0001515,13359,Vitória Nascimento Teixeira,Estudo longitudinal de nanotecnologia: estudo 13358,9.28
+A0001848,16326,Ana Silva Oliveira,Análise comparativa de robótica: estudo 16325,10.00
+A0000524,20629,Yuri Almeida Teixeira,Métodos computacionais de materiais quânticos: estudo 20628,9.51
+A0003457,26283,Elisa Vieira Gomes,Modelagem de otimização: estudo 26282,9.29
+A0001088,21531,Natália Lima Oliveira,Avaliação experimental de microbiologia: estudo 21530,10.00
+A0001255,2890,Camila Carvalho Gomes,Estudo longitudinal de aprendizado de máquina: estudo 2889,9.33
+A0001589,17404,Tiago Oliveira Ribeiro,Métodos computacionais de física computacional: estudo 17403,9.28
+A0001515,21551,Vitória Nascimento Teixeira,Modelagem de controle de processos: estudo 21550,9.81
+A0002688,7404,Larissa Nascimento Barbosa,Modelagem de segurança da informação: estudo 7403,9.54
+A0000383,12644,Tiago Teixeira Ribeiro,Estudo longitudinal de controle de processos: estudo 12643,10.00
+A0000469,12644,Paula Silva Gomes,Estudo longitudinal de controle de processos: estudo 12643,9.11
+A0003518,15393,Sofia Ribeiro Barbosa,Avaliação experimental de sistemas distribuídos: estudo 15392,10.00
+A0001158,16295,Daniel Pereira Vieira,Métodos computacionais de robótica: estudo 16294,9.42
+A0002916,29762,Felipe Teixeira Martins,Métodos computacionais de física computacional: estudo 29761,9.85
+A0000690,2074,Otávio Vieira Pereira,Análise comparativa de microbiologia: estudo 2073,10.00
+A0000704,2074,Camila Oliveira Gomes,Análise comparativa de microbiologia: estudo 2073,9.17
+A0003871,2547,Paula Gomes Martins,Estudo longitudinal de materiais: estudo 2546,9.04
+A0000388,22804,Gabriela Oliveira Martins,Métodos computacionais de análise numérica: estudo 22803,10.00
+A0001819,27072,Natália Teixeira Nascimento,Estudo longitudinal de sistemas distribuídos: estudo 27071,10.00
+A0001160,2575,João Vieira Martins,Análise comparativa de materiais: estudo 2574,10.00
+A0001750,10257,Gabriela Martins Nascimento,Métodos computacionais de bancos de dados: estudo 10256,9.15
+A0001775,10257,Bruno Lima Silva,Métodos computacionais de bancos de dados: estudo 10256,10.00
+A0000547,16773,Larissa Vieira Teixeira,Análise comparativa de estatística: estudo 16772,9.00
+A0000722,19231,Ana Oliveira Nascimento,Avaliação experimental de materiais: estudo 19230,9.04
+A0001774,953,Ana Barbosa Lima,Métodos computacionais de aprendizado de máquina: estudo 952,9.77
+A0000026,21916,Daniel Silva Oliveira,Métodos computacionais de aprendizado de máquina: estudo 21915,10.00
+A0001029,22236,Vitória Silva Pereira,Métodos computacionais de segurança da informação: estudo 22235,9.31
+A0003237,22236,Rafael Pereira Vieira,Métodos computacionais de segurança da informação: estudo 22235,9.86
+A0000335,16677,Larissa Almeida Carvalho,Avaliação experimental de sistemas distribuídos: estudo 16676,9.17
+A0001286,27675,Otávio Dias Lima,Avaliação experimental de aprendizado de máquina: estudo 27674,10.00

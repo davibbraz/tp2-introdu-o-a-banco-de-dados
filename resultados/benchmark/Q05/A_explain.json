@@ -1,0 +1,66 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "cost_info": {
+      "query_cost": "136.10"
+    },
+    "nested_loop": [
+      {
+        "table": {
+          "table_name": "j",
+          "access_type": "ALL",
+          "possible_keys": [
+            "PRIMARY"
+          ],
+          "rows_examined_per_scan": 600,
+          "rows_produced_per_join": 60,
+          "filtered": "10.00",
+          "cost_info": {
+            "read_cost": "55.50",
+            "eval_cost": "6.00",
+            "prefix_cost": "61.50",
+            "data_read_per_join": "88K"
+          },
+          "used_columns": [
+            "id_projeto",
+            "agencia_fomento"
+          ],
+          "attached_condition": "(`gestao_pesquisa`.`j`.`agencia_fomento` = 'CNPq')"
+        }
+      },
+      {
+        "table": {
+          "table_name": "p",
+          "access_type": "ref",
+          "possible_keys": [
+            "id_projeto"
+          ],
+          "key": "id_projeto",
+          "used_key_parts": [
+            "id_projeto"
+          ],
+          "key_length": "5",
+          "ref": [
+            "gestao_pesquisa.j.id_projeto"
+          ],
+          "rows_examined_per_scan": 3,
+          "rows_produced_per_join": 21,
+          "filtered": "10.00",
+          "cost_info": {
+            "read_cost": "53.29",
+            "eval_cost": "2.13",
+            "prefix_cost": "136.10",
+            "data_read_per_join": "40K"
+          },
+          "used_columns": [
+            "id_pesquisa",
+            "titulo",
+            "status",
+            "id_projeto"
+          ],
+          "attached_condition": "(`gestao_pesquisa`.`p`.`status` = 'Em andamento')"
+        }
+      }
+    ]
+  }
+}

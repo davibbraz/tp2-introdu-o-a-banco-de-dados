@@ -1,0 +1,4 @@
+-> Nested loop inner join  (cost=1488 rows=2750) (actual time=0.0918..5.11 rows=2750 loops=1)
+    -> Covering index lookup on pc using idx_palavra_termo (palavra_chave='aprendizado de máquina')  (cost=526 rows=2750) (actual time=0.0773..0.936 rows=2750 loops=1)
+    -> Single-row index lookup on a using PRIMARY (id_artigo=pc.id_artigo)  (cost=0.25 rows=1) (actual time=0.00138..0.0014 rows=1 loops=2750)
+

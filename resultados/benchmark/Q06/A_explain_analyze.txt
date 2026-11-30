@@ -1,0 +1,8 @@
+-> Nested loop inner join  (cost=5830 rows=1343) (actual time=0.238..53.2 rows=568 loops=1)
+    -> Nested loop inner join  (cost=4574 rows=3588) (actual time=0.21..48.2 rows=1485 loops=1)
+        -> Index range scan on r using idx_artigo_data over ('2024-01-01' <= data_publicacao < '2025-01-01'), with index condition: ((r.data_publicacao >= DATE'2024-01-01') and (r.data_publicacao < DATE'2025-01-01'))  (cost=806 rows=1791) (actual time=0.161..4.73 rows=1791 loops=1)
+        -> Filter: (l.nota >= 9.00)  (cost=1.5 rows=2) (actual time=0.0229..0.0241 rows=0.829 loops=1791)
+            -> Index lookup on l using id_artigo (id_artigo=r.id_artigo)  (cost=1.5 rows=6.01) (actual time=0.0219..0.0236 rows=5.89 loops=1791)
+    -> Filter: (a.curso = 'Computação')  (cost=0.25 rows=0.374) (actual time=0.00327..0.00329 rows=0.382 loops=1485)
+        -> Single-row index lookup on a using PRIMARY (matricula=l.matricula)  (cost=0.25 rows=1) (actual time=0.00305..0.00307 rows=1 loops=1485)
+
