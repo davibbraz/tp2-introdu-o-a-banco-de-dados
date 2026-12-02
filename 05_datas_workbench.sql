@@ -1,7 +1,6 @@
 USE gestao_pesquisa;
 
--- Somente leitura. Executar todas as instruções no Workbench.
--- Um DATE não contém horário; comparar os componentes e a string enviada pelo servidor.
+
 SELECT VERSION(), @@session.time_zone, @@system_time_zone;
 
 SELECT CAST('2026-04-07' AS DATE) AS data_date,
@@ -10,7 +9,7 @@ SELECT CAST('2026-04-07' AS DATE) AS data_date,
        YEAR('2026-04-07') AS ano,
        MONTH('2026-04-07') AS mes,
        DAYOFMONTH('2026-04-07') AS dia;
--- Esperado: 2026-04-07; "2026-04-07"; "07/04/2026"; 2026; 4; 7.
+
 
 SELECT matricula, data_ingresso,
        CAST(data_ingresso AS CHAR) AS texto_iso,
