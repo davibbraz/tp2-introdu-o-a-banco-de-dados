@@ -1,7 +1,6 @@
 
 USE gestao_pesquisa;
 
--- Professor
 CREATE TABLE Professor (
     siape VARCHAR(15) PRIMARY KEY,
     nome VARCHAR(150) NOT NULL,
@@ -9,7 +8,6 @@ CREATE TABLE Professor (
     area VARCHAR(100) NOT NULL
 );
 
--- Aluno
 CREATE TABLE Aluno (
     matricula VARCHAR(15) PRIMARY KEY,
     nome VARCHAR(150) NOT NULL,
@@ -24,7 +22,6 @@ CREATE TABLE Aluno (
         ON DELETE RESTRICT
 );
 
--- Projeto
 CREATE TABLE Projeto (
     id_projeto INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     titulo VARCHAR(255) NOT NULL,
@@ -38,7 +35,7 @@ CREATE TABLE Projeto (
         ON DELETE RESTRICT
 );
 
--- Pesquisa
+
 CREATE TABLE Pesquisa (
     id_pesquisa INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     titulo VARCHAR(255) NOT NULL,
@@ -53,7 +50,7 @@ CREATE TABLE Pesquisa (
         ON DELETE SET NULL
 );
 
--- Artigo
+
 CREATE TABLE Artigo (
     id_artigo INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     titulo VARCHAR(255) NOT NULL,
@@ -69,7 +66,7 @@ CREATE TABLE Artigo (
         ON DELETE RESTRICT
 );
 
--- Participa
+
 CREATE TABLE Participa (
     matricula VARCHAR(15),
     id_pesquisa INT UNSIGNED,
@@ -87,7 +84,7 @@ CREATE TABLE Participa (
         ON DELETE CASCADE
 );
 
--- Leitura
+
 CREATE TABLE Leitura (
     matricula VARCHAR(15),
     id_artigo INT UNSIGNED,
@@ -106,7 +103,7 @@ CREATE TABLE Leitura (
         ON DELETE CASCADE
 );
 
--- Citacao
+
 CREATE TABLE Citacao (
     id_pesquisa INT UNSIGNED,
     id_artigo INT UNSIGNED,
@@ -124,7 +121,7 @@ CREATE TABLE Citacao (
         ON DELETE RESTRICT
 );
 
--- Palavra-chave
+
 CREATE TABLE PalavraChave (
     id_artigo INT UNSIGNED,
     palavra_chave VARCHAR(100),
